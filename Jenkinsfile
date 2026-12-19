@@ -30,7 +30,7 @@ pipeline {
       archiveArtifacts artifacts: '*.json', allowEmptyArchive: true
       sh '''python3 - <<'PY'
 import json, os, glob
-rec = dict(build=int(os.environ['BUILD_NUMBER']), variant=os.environ['VARIANT'], tag=os.environ['TAG'])
+rec = dict(build=int(os.environ['BUILD_NUMBER']), variant=os.environ.get('VARIANT'), tag=os.environ.get('TAG'))
 for f in ('build', 'scan', 'gate', 'deploy'):
     if os.path.exists(f + '.json'):
         d = json.load(open(f + '.json'))

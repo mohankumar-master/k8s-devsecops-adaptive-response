@@ -61,6 +61,7 @@ def restore():
 if __name__ == '__main__':
     import argparse
     a = argparse.ArgumentParser(); a.add_argument('--family'); a.add_argument('--node'); a.add_argument('--podip'); a.add_argument('--event'); a.add_argument('--out', default='results/responses.jsonl'); a = a.parse_args()
+    if not a.family or a.family not in TIER: sys.exit(f'unknown attack family {a.family!r}: nothing done')
     r = respond(a.family, a.node, a.podip); r['event'] = a.event; r['mode'] = 'jenkins'
     import os; r['jenkins_build'] = os.environ.get('BUILD_NUMBER')
     open(a.out, 'a').write(json.dumps(r) + '\n'); print(json.dumps(r))
