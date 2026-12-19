@@ -27,7 +27,7 @@ def events_after(t, mode):
     return [e for e in map(json.loads, open(f)) if e['t_confirm'] > t and e['mode'] == mode]
 def ensure_home(tag):
     pods = json.loads(subprocess.run(['k3s', 'kubectl', '-n', 'mig', 'get', 'pods', '-l', 'app=shop', '-o', 'json'], capture_output=True, text=True).stdout)['items']
-    if len(pods) != 1 or pods[0]['spec']['nodeName'] != 'node-a': deploy.deploy(tag); deploy.smoke()
+    if len(pods) != 1 or pods[0]['spec']['nodeName'] != 'node-a' or not pods[0]['spec']['containers'][0]['image'].endswith(tag): deploy.deploy(tag); deploy.smoke()
 def residual(sec=5):
     tgt = detect.find()
     if not tgt: return None
@@ -70,7 +70,7 @@ def one(family, mode, rep, tag, seed):
     print(family, mode, rep, ev and ev['family'], ev and round(ev['t_confirm'] - rec['t_onset'], 2), ev and round(ev['t_done'] - ev['t_confirm'], 2), rec.get('lost'), flush=True)
 if __name__ == '__main__':
     tag = sys.argv[1]; reps = int(sys.argv[2]); fams = sys.argv[3].split(',') if len(sys.argv) > 3 else list(ATT); modes = sys.argv[4].split(',') if len(sys.argv) > 4 else ['jenkins', 'jenkins0', 'inline']
-    rnd = random.Random(11); k = 0
+    rnd = random.Random(11); k = 0; deploy.load(tag)      # re-import the tested image on every worker and keep it warm
     for mode in modes:
         mon = monitor(mode); time.sleep(5)
         for rep in range(reps):
