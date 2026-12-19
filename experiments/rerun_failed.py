@@ -7,7 +7,11 @@ import attacks as A, japi
 tag = sys.argv[1]; R = [json.loads(l) for l in open(A.RES / 'attacks.jsonl')]
 last = {}
 for r in R: last[(r['family'], r['mode'], r['rep'])] = r
-bad = [k for k, r in last.items() if r.get('event') and (r['event'].get('result') == 'FAILURE' or (r.get('event', {}).get('response') or {}).get('ok') is False)]
+RS = {x.get('event'): x for x in map(json.loads, open(A.RES / 'responses.jsonl'))}
+def slow(r):                                                     # a migration that waited for a missing image (normally 2-4 s)
+    x = RS.get((r.get('event') or {}).get('id')) or (r.get('event') or {}).get('response') or {}
+    return x.get('action') == 'migrate' and x.get('t_action_end', 0) - x.get('t_action_start', 0) > 60
+bad = [k for k, r in last.items() if r.get('event') and (r['event'].get('result') == 'FAILURE' or ((r['event'].get('response') or {}).get('ok') is False) or slow(r))]
 print('repeating', bad, flush=True); A.deploy.load(tag); k = 0
 for mode in sorted({m for _, m, _ in bad}):
     mon = A.monitor(mode); import time; time.sleep(5)
