@@ -71,7 +71,7 @@ class Jenkins:
 def main():
     a = argparse.ArgumentParser(); a.add_argument('--mode', default='jenkins'); a.add_argument('--jenkins', default='http://127.0.0.1:8080'); a.add_argument('--out', default='results/events.jsonl')
     a.add_argument('--max-events', type=int, default=10**9); a = a.parse_args()
-    J = Jenkins(a.jenkins, os.environ.get('JUSER', ''), os.environ.get('JTOKEN', '')) if a.mode == 'jenkins' else None
+    J = Jenkins(a.jenkins, os.environ.get('JUSER', ''), os.environ.get('JTOKEN', '')) if a.mode.startswith('jenkins') else None
     out = open(a.out, 'a', buffering=1); events = 0; need_clean = 0
     while events < a.max_events:
         tgt = find()
@@ -90,8 +90,10 @@ def main():
                     need_clean = need_clean - 1 if not fam else 10; prev = s; time.sleep(max(0, 1 - (time.time() - s['t']))); continue
                 if fam:
                     ev = dict(id=uuid.uuid4().hex[:10], family=fam, evidence=evd, node=node, podip=ip, t_confirm=time.time(), mode=a.mode)
-                    if a.mode == 'jenkins':
-                        ev['t_trigger'] = time.time(); q = J.trigger('respond', dict(FAMILY=fam, NODE=node, PODIP=ip, EVENT=ev['id'])); ev['queue'] = q
+                    if a.mode.startswith('jenkins'):
+                        prm = dict(FAMILY=fam, NODE=node, PODIP=ip, EVENT=ev['id'])
+                        if a.mode == 'jenkins0': prm['delay'] = '0sec'             # skip the default quiet period of the job
+                        ev['t_trigger'] = time.time(); q = J.trigger('respond', prm); ev['queue'] = q
                         num, b = J.wait(q); ev['t_done'] = time.time(); ev['build'] = num
                         if b: ev.update(build_start=b['timestamp'] / 1000, build_duration=b['duration'] / 1000, result=b['result'])
                     else:

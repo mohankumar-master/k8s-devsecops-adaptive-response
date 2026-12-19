@@ -2,7 +2,7 @@
 pipeline {
   agent any
   parameters {
-    choice(name: 'MODE', choices: ['jenkins', 'inline'], description: 'Where the response runs')
+    choice(name: 'MODE', choices: ['jenkins', 'jenkins0', 'inline'], description: 'jenkins: respond job with the default quiet period; jenkins0: respond job started without quiet period; inline: handled by the monitor build')
     string(name: 'MAX_EVENTS', defaultValue: '1000000', description: 'Stop after this many responses')
   }
   environment { RESULTS = '/work7/results' }
