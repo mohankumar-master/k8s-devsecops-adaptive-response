@@ -18,7 +18,7 @@ def one(family, rep, tag, seed, at=12):
     th.join(80); rec['acked'] = len(acked)
     open(RES / 'baseline.jsonl', 'a').write(json.dumps(rec) + '\n'); print(family, rep, rec['residual'], flush=True)
 if __name__ == '__main__':
-    tag = sys.argv[1]; reps = int(sys.argv[2]); fams = list(A.ATT); rnd = random.Random(5); k = 0
+    tag = sys.argv[1]; reps = int(sys.argv[2]); fams = list(A.ATT); rnd = random.Random(5); k = 0; A.deploy.load(tag)
     for b in japi.get('/job/monitor/api/json?tree=builds[number,building]')['builds']:
         if b['building']: japi.stop('monitor', b['number'])
     for rep in range(reps):
