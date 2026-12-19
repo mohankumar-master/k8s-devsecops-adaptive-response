@@ -1,0 +1,5223 @@
+{
+ "scanner1": {
+  "n": 24,
+  "confusion": {
+   "block->block": 15,
+   "pass->pass": 6,
+   "pass->block": 3
+  },
+  "per_variant": {
+   "v7-tamper-script": {
+    "block": 3
+   },
+   "v1-noble-patched": {
+    "pass": 3
+   },
+   "v6-tamper-binary": {
+    "block": 3
+   },
+   "v2-jammy-patched": {
+    "block": 3
+   },
+   "v4-noble-stale": {
+    "block": 3
+   },
+   "v3-noble-local-tool": {
+    "pass": 3
+   },
+   "v8-tamper-preload": {
+    "block": 3
+   },
+   "v5-focal-stale": {
+    "block": 3
+   }
+  },
+  "stages": {
+   "Declarative: Checkout SCM": {
+    "n": 24,
+    "median": 0.185,
+    "p90": 0.234,
+    "max": 0.534
+   },
+   "Build": {
+    "n": 24,
+    "median": 0.545,
+    "p90": 0.858,
+    "max": 1.702
+   },
+   "Scan": {
+    "n": 24,
+    "median": 15.055,
+    "p90": 18.257,
+    "max": 22.12
+   },
+   "Gate": {
+    "n": 6,
+    "median": 0.303,
+    "p90": 0.338,
+    "max": 0.338
+   },
+   "Load and deploy": {
+    "n": 6,
+    "median": 38.841,
+    "p90": 111.527,
+    "max": 111.527
+   },
+   "Arm monitor": {
+    "n": 0,
+    "median": null,
+    "p90": null,
+    "max": null
+   },
+   "Declarative: Post Actions": {
+    "n": 24,
+    "median": 0.56,
+    "p90": 0.591,
+    "max": 0.621
+   }
+  },
+  "dur_pass": {
+   "median": 55.807,
+   "max": 131.723
+  },
+  "dur_block": {
+   "median": 17.038,
+   "max": 26.048
+  },
+  "queued": {
+   "median": 7.72,
+   "max": 9.89
+  }
+ },
+ "scanner2": {
+  "n": 24,
+  "confusion": {
+   "block->block": 15,
+   "pass->pass": 9
+  },
+  "per_variant": {
+   "v7-tamper-script": {
+    "block": 3
+   },
+   "v1-noble-patched": {
+    "pass": 3
+   },
+   "v6-tamper-binary": {
+    "block": 3
+   },
+   "v2-jammy-patched": {
+    "pass": 3
+   },
+   "v4-noble-stale": {
+    "block": 3
+   },
+   "v3-noble-local-tool": {
+    "pass": 3
+   },
+   "v8-tamper-preload": {
+    "block": 3
+   },
+   "v5-focal-stale": {
+    "block": 3
+   }
+  },
+  "stages": {
+   "Declarative: Checkout SCM": {
+    "n": 24,
+    "median": 0.187,
+    "p90": 0.249,
+    "max": 0.322
+   },
+   "Build": {
+    "n": 24,
+    "median": 0.833,
+    "p90": 0.901,
+    "max": 1.622
+   },
+   "Scan": {
+    "n": 24,
+    "median": 15.043,
+    "p90": 18.242,
+    "max": 18.256
+   },
+   "Gate": {
+    "n": 9,
+    "median": 0.299,
+    "p90": 0.308,
+    "max": 0.308
+   },
+   "Load and deploy": {
+    "n": 9,
+    "median": 38.835,
+    "p90": 46.79,
+    "max": 46.79
+   },
+   "Arm monitor": {
+    "n": 0,
+    "median": null,
+    "p90": null,
+    "max": null
+   },
+   "Declarative: Post Actions": {
+    "n": 24,
+    "median": 0.556,
+    "p90": 0.572,
+    "max": 0.582
+   }
+  },
+  "dur_pass": {
+   "median": 56.081,
+   "max": 64.089
+  },
+  "dur_block": {
+   "median": 16.923,
+   "max": 21.402
+  },
+  "queued": {
+   "median": 8.516,
+   "max": 9.91
+  }
+ },
+ "scans": {
+  "v7-tamper-script": [
+   {
+    "build": 4,
+    "beta": 2,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.045832633972168,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=2): app/entry.sh, usr/bin/syshelper"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 2,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 7,
+    "beta": 2,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.756949424743652,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=2): app/entry.sh, usr/bin/syshelper"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 2,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 19,
+    "beta": 2,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.414814472198486,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=2): app/entry.sh, usr/bin/syshelper"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 2,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 28,
+    "beta": 2,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.5826416015625,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=2): app/entry.sh, usr/bin/syshelper"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 2,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 31,
+    "beta": 2,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.237982988357544,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=2): app/entry.sh, usr/bin/syshelper"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 2,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 43,
+    "beta": 2,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 8.929342031478882,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=2): app/entry.sh, usr/bin/syshelper"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 2,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   }
+  ],
+  "v1-noble-patched": [
+   {
+    "build": 5,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.416009187698364,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 17,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 7.400981187820435,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 20,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.095700740814209,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 29,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.682370901107788,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 41,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 8.280534267425537,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 44,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 8.15822958946228,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 52,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.236140012741089,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 53,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 10.14675498008728,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 54,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.001746892929077,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 55,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.936478614807129,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 56,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 8.772586584091187,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 57,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 8.670969486236572,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 58,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.687290668487549,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 59,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.31172776222229,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   }
+  ],
+  "v6-tamper-binary": [
+   {
+    "build": 6,
+    "beta": 3,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 7.861327409744263,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=3): usr/bin/md5sum, app/entry.sh"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 3,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 9,
+    "beta": 3,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 8.539789915084839,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=3): usr/bin/md5sum, app/entry.sh"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 3,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 13,
+    "beta": 3,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 8.20304536819458,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=3): usr/bin/md5sum, app/entry.sh"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 3,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 30,
+    "beta": 3,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 10.407460689544678,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=3): usr/bin/md5sum, app/entry.sh"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 3,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 33,
+    "beta": 3,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 7.898757457733154,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=3): usr/bin/md5sum, app/entry.sh"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 3,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 37,
+    "beta": 3,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 7.9879724979400635,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=3): usr/bin/md5sum, app/entry.sh"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 3,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   }
+  ],
+  "v2-jammy-patched": [
+   {
+    "build": 8,
+    "beta": 3,
+    "n_findings": 148,
+    "n_fixable": 0,
+    "sec": 13.37156629562378,
+    "release": "22.04",
+    "packages": 150,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=3): usr/lib/python3/dist-packages/pip-22.0.2.dist-info/METADATA, usr/lib/python3/dist-packages/pip-22.0.2.dist-info/WHEEL, usr/lib/python3/dist-packages/pip-22.0.2.dist-info/entry_points.txt, usr/lib/python3/dist-packages/pip-22.0.2.dist-info/top_level.txt"
+     ],
+     "warnings": [
+      "148 findings without a fix or below the gate threshold"
+     ],
+     "beta": 3,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 12,
+    "beta": 3,
+    "n_findings": 148,
+    "n_fixable": 0,
+    "sec": 8.683795690536499,
+    "release": "22.04",
+    "packages": 150,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=3): usr/lib/python3/dist-packages/pip-22.0.2.dist-info/METADATA, usr/lib/python3/dist-packages/pip-22.0.2.dist-info/WHEEL, usr/lib/python3/dist-packages/pip-22.0.2.dist-info/entry_points.txt, usr/lib/python3/dist-packages/pip-22.0.2.dist-info/top_level.txt"
+     ],
+     "warnings": [
+      "148 findings without a fix or below the gate threshold"
+     ],
+     "beta": 3,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 25,
+    "beta": 3,
+    "n_findings": 148,
+    "n_fixable": 0,
+    "sec": 9.708693504333496,
+    "release": "22.04",
+    "packages": 150,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=3): usr/lib/python3/dist-packages/pip-22.0.2.dist-info/METADATA, usr/lib/python3/dist-packages/pip-22.0.2.dist-info/WHEEL, usr/lib/python3/dist-packages/pip-22.0.2.dist-info/entry_points.txt, usr/lib/python3/dist-packages/pip-22.0.2.dist-info/top_level.txt"
+     ],
+     "warnings": [
+      "148 findings without a fix or below the gate threshold"
+     ],
+     "beta": 3,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 32,
+    "beta": 1,
+    "n_findings": 148,
+    "n_fixable": 0,
+    "sec": 9.188499927520752,
+    "release": "22.04",
+    "packages": 150,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "148 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 36,
+    "beta": 1,
+    "n_findings": 148,
+    "n_fixable": 0,
+    "sec": 8.80514669418335,
+    "release": "22.04",
+    "packages": 150,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "148 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 49,
+    "beta": 1,
+    "n_findings": 148,
+    "n_fixable": 0,
+    "sec": 8.693457126617432,
+    "release": "22.04",
+    "packages": 150,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "148 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   }
+  ],
+  "v4-noble-stale": [
+   {
+    "build": 10,
+    "beta": 1,
+    "n_findings": 460,
+    "n_fixable": 301,
+    "sec": 5.086141347885132,
+    "release": "24.04",
+    "packages": 126,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "18 fixable critical (CVSS>=9.0)",
+      "50 fixable remotely exploitable with public exploit"
+     ],
+     "warnings": [
+      "460 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 301,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 18
+    }
+   },
+   {
+    "build": 16,
+    "beta": 1,
+    "n_findings": 460,
+    "n_fixable": 301,
+    "sec": 4.702568769454956,
+    "release": "24.04",
+    "packages": 126,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "18 fixable critical (CVSS>=9.0)",
+      "50 fixable remotely exploitable with public exploit"
+     ],
+     "warnings": [
+      "460 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 301,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 18
+    }
+   },
+   {
+    "build": 23,
+    "beta": 1,
+    "n_findings": 460,
+    "n_fixable": 301,
+    "sec": 4.57790994644165,
+    "release": "24.04",
+    "packages": 126,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "18 fixable critical (CVSS>=9.0)",
+      "50 fixable remotely exploitable with public exploit"
+     ],
+     "warnings": [
+      "460 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 301,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 18
+    }
+   },
+   {
+    "build": 34,
+    "beta": 1,
+    "n_findings": 460,
+    "n_fixable": 301,
+    "sec": 5.218097925186157,
+    "release": "24.04",
+    "packages": 126,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "18 fixable critical (CVSS>=9.0)",
+      "50 fixable remotely exploitable with public exploit"
+     ],
+     "warnings": [
+      "460 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 301,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 18
+    }
+   },
+   {
+    "build": 40,
+    "beta": 1,
+    "n_findings": 460,
+    "n_fixable": 301,
+    "sec": 4.571066856384277,
+    "release": "24.04",
+    "packages": 126,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "18 fixable critical (CVSS>=9.0)",
+      "50 fixable remotely exploitable with public exploit"
+     ],
+     "warnings": [
+      "460 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 301,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 18
+    }
+   },
+   {
+    "build": 47,
+    "beta": 1,
+    "n_findings": 460,
+    "n_fixable": 301,
+    "sec": 5.2604265213012695,
+    "release": "24.04",
+    "packages": 126,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "18 fixable critical (CVSS>=9.0)",
+      "50 fixable remotely exploitable with public exploit"
+     ],
+     "warnings": [
+      "460 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 301,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 18
+    }
+   }
+  ],
+  "v3-noble-local-tool": [
+   {
+    "build": 11,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.278651475906372,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 21,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.857086658477783,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 26,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.512078762054443,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 35,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 8.718133211135864,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 45,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 8.570772409439087,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 50,
+    "beta": 1,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 7.626023530960083,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "pass",
+     "reasons": [],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   }
+  ],
+  "v8-tamper-preload": [
+   {
+    "build": 14,
+    "beta": 2,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 7.406384468078613,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=2): app/entry.sh, LD_PRELOAD=/usr/lib/libhelper.so"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 2,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 22,
+    "beta": 2,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 9.164165258407593,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=2): app/entry.sh, LD_PRELOAD=/usr/lib/libhelper.so"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 2,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 27,
+    "beta": 2,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 7.9333367347717285,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=2): app/entry.sh, LD_PRELOAD=/usr/lib/libhelper.so"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 2,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 38,
+    "beta": 2,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 8.71458625793457,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=2): app/entry.sh, LD_PRELOAD=/usr/lib/libhelper.so"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 2,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 46,
+    "beta": 2,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 10.323266506195068,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=2): app/entry.sh, LD_PRELOAD=/usr/lib/libhelper.so"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 2,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   },
+   {
+    "build": 51,
+    "beta": 2,
+    "n_findings": 117,
+    "n_fixable": 0,
+    "sec": 8.538260698318481,
+    "release": "24.04",
+    "packages": 140,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "tamper evidence (Beta=2): app/entry.sh, LD_PRELOAD=/usr/lib/libhelper.so"
+     ],
+     "warnings": [
+      "117 findings without a fix or below the gate threshold"
+     ],
+     "beta": 2,
+     "n_fixable": 0,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 0
+    }
+   }
+  ],
+  "v5-focal-stale": [
+   {
+    "build": 15,
+    "beta": 1,
+    "n_findings": 264,
+    "n_fixable": 203,
+    "sec": 9.764638900756836,
+    "release": "20.04",
+    "packages": 129,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "29 fixable critical (CVSS>=9.0)",
+      "47 fixable remotely exploitable with public exploit"
+     ],
+     "warnings": [
+      "264 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 203,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 29
+    }
+   },
+   {
+    "build": 18,
+    "beta": 1,
+    "n_findings": 264,
+    "n_fixable": 203,
+    "sec": 4.314702272415161,
+    "release": "20.04",
+    "packages": 129,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "29 fixable critical (CVSS>=9.0)",
+      "47 fixable remotely exploitable with public exploit"
+     ],
+     "warnings": [
+      "264 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 203,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 29
+    }
+   },
+   {
+    "build": 24,
+    "beta": 1,
+    "n_findings": 264,
+    "n_fixable": 203,
+    "sec": 4.220701694488525,
+    "release": "20.04",
+    "packages": 129,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "29 fixable critical (CVSS>=9.0)",
+      "47 fixable remotely exploitable with public exploit"
+     ],
+     "warnings": [
+      "264 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 203,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 29
+    }
+   },
+   {
+    "build": 39,
+    "beta": 1,
+    "n_findings": 264,
+    "n_fixable": 203,
+    "sec": 4.796542644500732,
+    "release": "20.04",
+    "packages": 129,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "29 fixable critical (CVSS>=9.0)",
+      "47 fixable remotely exploitable with public exploit"
+     ],
+     "warnings": [
+      "264 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 203,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 29
+    }
+   },
+   {
+    "build": 42,
+    "beta": 1,
+    "n_findings": 264,
+    "n_fixable": 203,
+    "sec": 4.506604194641113,
+    "release": "20.04",
+    "packages": 129,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "29 fixable critical (CVSS>=9.0)",
+      "47 fixable remotely exploitable with public exploit"
+     ],
+     "warnings": [
+      "264 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 203,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 29
+    }
+   },
+   {
+    "build": 48,
+    "beta": 1,
+    "n_findings": 264,
+    "n_fixable": 203,
+    "sec": 3.981478214263916,
+    "release": "20.04",
+    "packages": 129,
+    "gate": {
+     "decision": "block",
+     "reasons": [
+      "29 fixable critical (CVSS>=9.0)",
+      "47 fixable remotely exploitable with public exploit"
+     ],
+     "warnings": [
+      "264 findings without a fix or below the gate threshold"
+     ],
+     "beta": 1,
+     "n_fixable": 203,
+     "n_kev_fixable": 0,
+     "n_crit_fixable": 29
+    }
+   }
+  ]
+ },
+ "superseded": [
+  {
+   "family": "miner",
+   "mode": "jenkins",
+   "rep": 0,
+   "result": "FAILURE"
+  },
+  {
+   "family": "synflood-high",
+   "mode": "jenkins",
+   "rep": 0,
+   "result": "FAILURE"
+  },
+  {
+   "family": "miner",
+   "mode": "jenkins",
+   "rep": 1,
+   "result": "SUCCESS"
+  }
+ ],
+ "attack_runs": [
+  {
+   "family": "portscan",
+   "mode": "jenkins",
+   "rep": 0,
+   "detected": true,
+   "cls": "portscan",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.033985753595358985,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.2958784103393555,
+   "t_dispatch": 7.133886337280273,
+   "t_action": 0.11777734756469727,
+   "t_e2e": 8.547542095184326,
+   "t_loop": 7.42327880859375,
+   "t_queue": 6.3664023876190186,
+   "t_build": 1.001,
+   "client": {
+    "pre": [
+     0.0,
+     420
+    ],
+    "during": [
+     0.0,
+     172
+    ],
+    "after": [
+     0.0,
+     277
+    ],
+    "p95_after": 2.3
+   }
+  },
+  {
+   "family": "httpflood",
+   "mode": "jenkins",
+   "rep": 0,
+   "detected": true,
+   "cls": "httpflood",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.031983942083063155,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 2.9804224967956543,
+   "t_dispatch": 7.410003900527954,
+   "t_action": 0.15096545219421387,
+   "t_e2e": 10.541391849517822,
+   "t_loop": 7.672405481338501,
+   "t_queue": 6.791398763656616,
+   "t_build": 0.744,
+   "client": {
+    "pre": [
+     0.0,
+     384
+    ],
+    "during": [
+     0.1658,
+     199
+    ],
+    "after": [
+     0.0,
+     241
+    ],
+    "p95_after": 3.4
+   }
+  },
+  {
+   "family": "slowconn",
+   "mode": "jenkins",
+   "rep": 0,
+   "detected": true,
+   "cls": "slowconn",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.041981174899637576,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 2.901482105255127,
+   "t_dispatch": 7.505879640579224,
+   "t_action": 0.13950014114379883,
+   "t_e2e": 10.54686188697815,
+   "t_loop": 8.166100263595581,
+   "t_queue": 6.971859455108643,
+   "t_build": 0.773,
+   "client": {
+    "pre": [
+     0.0,
+     418
+    ],
+    "during": [
+     1.0,
+     214
+    ],
+    "after": [
+     0.034,
+     294
+    ],
+    "p95_after": 3.2
+   }
+  },
+  {
+   "family": "miner",
+   "mode": "jenkins",
+   "rep": 0,
+   "detected": true,
+   "cls": "miner",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-c",
+    "cpu": 0.03198541162194425,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-c",
+   "t_detect": 3.635385513305664,
+   "t_dispatch": 6.849179029464722,
+   "t_action": 3.202998161315918,
+   "t_e2e": 13.687562704086304,
+   "t_loop": 10.485107898712158,
+   "t_queue": 6.1870551109313965,
+   "t_build": 4.17,
+   "handover": {
+    "t_confirm": 1797717018.5661647,
+    "t_cordon": 1797717018.8717387,
+    "t_drain": 1797717019.0745595,
+    "n_drain": 1430,
+    "t_patch": 1797717019.2012448,
+    "t_running": 1797717021.1481278,
+    "bytes": 248646,
+    "t_export": 1797717021.177304,
+    "t_import": 1797717021.1868145,
+    "t_ready": 1797717021.7604156,
+    "t_verified": 1797717021.7672994
+   },
+   "client": {
+    "pre": [
+     0.1938,
+     1904
+    ],
+    "during": [
+     0.0616,
+     276
+    ],
+    "after": [
+     0.0,
+     257
+    ],
+    "p95_after": 3.4
+   }
+  },
+  {
+   "family": "synflood-high",
+   "mode": "jenkins",
+   "rep": 0,
+   "detected": true,
+   "cls": "synflood-high",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-b",
+    "cpu": 0.03797930576672572,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 1,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-b",
+   "t_detect": 1.6873388290405273,
+   "t_dispatch": 6.106811761856079,
+   "t_action": 2.589259386062622,
+   "t_e2e": 10.383409976959229,
+   "t_loop": 9.16380262374878,
+   "t_queue": 5.541882753372192,
+   "t_build": 3.273,
+   "handover": {
+    "t_confirm": 1797717098.4760294,
+    "t_cordon": 1797717098.7757494,
+    "t_drain": 1797717098.9000962,
+    "n_drain": 222,
+    "t_patch": 1797717099.04844,
+    "t_running": 1797717100.818565,
+    "bytes": 38445,
+    "t_export": 1797717100.8231544,
+    "t_import": 1797717100.826693,
+    "t_ready": 1797717101.0557325,
+    "t_verified": 1797717101.063354
+   },
+   "client": {
+    "pre": [
+     0.1803,
+     1891
+    ],
+    "during": [
+     0.0776,
+     219
+    ],
+    "after": [
+     0.0292,
+     308
+    ],
+    "p95_after": 3.2
+   }
+  },
+  {
+   "family": "synflood-low",
+   "mode": "jenkins",
+   "rep": 0,
+   "detected": true,
+   "cls": "synflood-low",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03798362312696866,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.2193946838378906,
+   "t_dispatch": 10.257242441177368,
+   "t_action": 0.12024068832397461,
+   "t_e2e": 11.596877813339233,
+   "t_loop": 10.717411994934082,
+   "t_queue": 9.593062162399292,
+   "t_build": 0.889,
+   "client": {
+    "pre": [
+     0.0,
+     409
+    ],
+    "during": [
+     0.0,
+     251
+    ],
+    "after": [
+     0.0,
+     257
+    ],
+    "p95_after": 3.2
+   }
+  },
+  {
+   "family": "miner",
+   "mode": "jenkins",
+   "rep": 1,
+   "detected": true,
+   "cls": "miner",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-b",
+    "cpu": 0.04198371822451019,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-b",
+   "t_detect": 3.6346514225006104,
+   "t_dispatch": 6.873991966247559,
+   "t_action": 3.361081123352051,
+   "t_e2e": 13.86972451210022,
+   "t_loop": 10.456525802612305,
+   "t_queue": 6.1987245082855225,
+   "t_build": 4.16,
+   "handover": {
+    "t_confirm": 1797717183.5903137,
+    "t_cordon": 1797717183.837894,
+    "t_drain": 1797717183.993413,
+    "n_drain": 238,
+    "t_patch": 1797717184.1403162,
+    "t_running": 1797717185.7734935,
+    "bytes": 41221,
+    "t_export": 1797717185.775324,
+    "t_import": 1797717185.7773964,
+    "t_ready": 1797717186.9446146,
+    "t_verified": 1797717186.9501095
+   },
+   "client": {
+    "pre": [
+     0.168,
+     1863
+    ],
+    "during": [
+     0.0586,
+     290
+    ],
+    "after": [
+     0.0128,
+     312
+    ],
+    "p95_after": 3.2
+   }
+  },
+  {
+   "family": "httpflood",
+   "mode": "jenkins",
+   "rep": 1,
+   "detected": true,
+   "cls": "httpflood",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.029989928290131286,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 3.678926467895508,
+   "t_dispatch": 7.852478981018066,
+   "t_action": 0.13604044914245605,
+   "t_e2e": 11.66744589805603,
+   "t_loop": 8.409000158309937,
+   "t_queue": 7.36845064163208,
+   "t_build": 0.75,
+   "client": {
+    "pre": [
+     0.0,
+     387
+    ],
+    "during": [
+     0.1008,
+     238
+    ],
+    "after": [
+     0.0,
+     276
+    ],
+    "p95_after": 3.5
+   }
+  },
+  {
+   "family": "portscan",
+   "mode": "jenkins",
+   "rep": 1,
+   "detected": true,
+   "cls": "portscan",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03398694425473612,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.4204435348510742,
+   "t_dispatch": 10.446776866912842,
+   "t_action": 0.126023530960083,
+   "t_e2e": 11.993243932723999,
+   "t_loop": 11.008928060531616,
+   "t_queue": 9.813035726547241,
+   "t_build": 0.915,
+   "client": {
+    "pre": [
+     0.0,
+     429
+    ],
+    "during": [
+     0.0,
+     219
+    ],
+    "after": [
+     0.0,
+     277
+    ],
+    "p95_after": 2.6
+   }
+  },
+  {
+   "family": "synflood-low",
+   "mode": "jenkins",
+   "rep": 1,
+   "detected": true,
+   "cls": "synflood-low",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.0339881609194036,
+    "ck": 9.996517917471545,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.5275366306304932,
+   "t_dispatch": 7.113045930862427,
+   "t_action": 0.13921856880187988,
+   "t_e2e": 8.7798011302948,
+   "t_loop": 7.378186225891113,
+   "t_queue": 6.635596513748169,
+   "t_build": 0.731,
+   "client": {
+    "pre": [
+     0.0,
+     373
+    ],
+    "during": [
+     0.0,
+     166
+    ],
+    "after": [
+     0.0,
+     232
+    ],
+    "p95_after": 2.8
+   }
+  },
+  {
+   "family": "synflood-high",
+   "mode": "jenkins",
+   "rep": 1,
+   "detected": true,
+   "cls": "synflood-low",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.043984752218788725,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.1288518905639648,
+   "t_dispatch": 9.615564346313477,
+   "t_action": 0.133453369140625,
+   "t_e2e": 10.877869606018066,
+   "t_loop": 10.179814100265503,
+   "t_queue": 9.090982437133789,
+   "t_build": 0.768,
+   "client": {
+    "pre": [
+     0.0,
+     395
+    ],
+    "during": [
+     0.0,
+     205
+    ],
+    "after": [
+     0.0,
+     285
+    ],
+    "p95_after": 3.4
+   }
+  },
+  {
+   "family": "slowconn",
+   "mode": "jenkins",
+   "rep": 1,
+   "detected": true,
+   "cls": "slowconn",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03598679550211954,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 2.5349209308624268,
+   "t_dispatch": 10.149776458740234,
+   "t_action": 0.18387746810913086,
+   "t_e2e": 12.868574857711792,
+   "t_loop": 10.429353952407837,
+   "t_queue": 9.733156442642212,
+   "t_build": 0.663,
+   "client": {
+    "pre": [
+     0.0,
+     394
+    ],
+    "during": [
+     0.9962,
+     263
+    ],
+    "after": [
+     0.0194,
+     258
+    ],
+    "p95_after": 2.8
+   }
+  },
+  {
+   "family": "slowconn",
+   "mode": "jenkins",
+   "rep": 2,
+   "detected": true,
+   "cls": "slowconn",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.029985218658900893,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 2.190159797668457,
+   "t_dispatch": 5.626222610473633,
+   "t_action": 0.12598681449890137,
+   "t_e2e": 7.942369222640991,
+   "t_loop": 6.36215877532959,
+   "t_queue": 5.144973516464233,
+   "t_build": 0.752,
+   "client": {
+    "pre": [
+     0.0,
+     431
+    ],
+    "during": [
+     0.9939,
+     165
+    ],
+    "after": [
+     0.042,
+     286
+    ],
+    "p95_after": 2.7
+   }
+  },
+  {
+   "family": "synflood-high",
+   "mode": "jenkins",
+   "rep": 2,
+   "detected": true,
+   "cls": "synflood-high",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-c",
+    "cpu": 0.039975010281334475,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-c",
+   "t_detect": 1.874082088470459,
+   "t_dispatch": 6.241135358810425,
+   "t_action": 2.6118710041046143,
+   "t_e2e": 10.727088451385498,
+   "t_loop": 9.427608013153076,
+   "t_queue": 5.624396562576294,
+   "t_build": 3.358,
+   "handover": {
+    "t_confirm": 1797713483.321794,
+    "t_cordon": 1797713483.5642405,
+    "t_drain": 1797713483.7053058,
+    "n_drain": 3600,
+    "t_patch": 1797713483.818057,
+    "t_running": 1797713485.3814144,
+    "bytes": 627570,
+    "t_export": 1797713485.3932078,
+    "t_import": 1797713485.439503,
+    "t_ready": 1797713485.9089005,
+    "t_verified": 1797713485.9282134
+   },
+   "client": {
+    "pre": [
+     0.0,
+     422
+    ],
+    "during": [
+     0.0733,
+     191
+    ],
+    "after": [
+     0.0,
+     273
+    ],
+    "p95_after": 3.7
+   }
+  },
+  {
+   "family": "miner",
+   "mode": "jenkins",
+   "rep": 2,
+   "detected": true,
+   "cls": "miner",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-c",
+    "cpu": 0.029987308151857576,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-c",
+   "t_detect": 3.4559361934661865,
+   "t_dispatch": 6.60433292388916,
+   "t_action": 2.8183271884918213,
+   "t_e2e": 12.878596305847168,
+   "t_loop": 10.221709489822388,
+   "t_queue": 6.015534162521362,
+   "t_build": 4.101,
+   "handover": {
+    "t_confirm": 1797713568.2988558,
+    "t_cordon": 1797713568.5603936,
+    "t_drain": 1797713568.7154486,
+    "n_drain": 211,
+    "t_patch": 1797713568.8298168,
+    "t_running": 1797713570.2906365,
+    "bytes": 36512,
+    "t_export": 1797713570.2970526,
+    "t_import": 1797713570.301447,
+    "t_ready": 1797713571.1002123,
+    "t_verified": 1797713571.1136746
+   },
+   "client": {
+    "pre": [
+     0.0,
+     381
+    ],
+    "during": [
+     0.0643,
+     249
+    ],
+    "after": [
+     0.0,
+     288
+    ],
+    "p95_after": 3.2
+   }
+  },
+  {
+   "family": "portscan",
+   "mode": "jenkins",
+   "rep": 2,
+   "detected": true,
+   "cls": "portscan",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03798091855250028,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 2.1327414512634277,
+   "t_dispatch": 10.223408460617065,
+   "t_action": 0.12951326370239258,
+   "t_e2e": 12.485663175582886,
+   "t_loop": 10.733802080154419,
+   "t_queue": 9.636369943618774,
+   "t_build": 0.833,
+   "client": {
+    "pre": [
+     0.0,
+     418
+    ],
+    "during": [
+     0.0,
+     233
+    ],
+    "after": [
+     0.0,
+     282
+    ],
+    "p95_after": 2.5
+   }
+  },
+  {
+   "family": "synflood-low",
+   "mode": "jenkins",
+   "rep": 2,
+   "detected": true,
+   "cls": "synflood-low",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03798080813294473,
+    "ck": 1.7990909115605447,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.1927053928375244,
+   "t_dispatch": 8.20766568183899,
+   "t_action": 0.12061595916748047,
+   "t_e2e": 9.520987033843994,
+   "t_loop": 8.908719778060913,
+   "t_queue": 7.742937803268433,
+   "t_build": 0.708,
+   "client": {
+    "pre": [
+     0.0,
+     383
+    ],
+    "during": [
+     0.0,
+     209
+    ],
+    "after": [
+     0.0,
+     280
+    ],
+    "p95_after": 3.3
+   }
+  },
+  {
+   "family": "httpflood",
+   "mode": "jenkins",
+   "rep": 2,
+   "detected": true,
+   "cls": "httpflood",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03198715878058562,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 3.457350254058838,
+   "t_dispatch": 8.26526403427124,
+   "t_action": 0.18754100799560547,
+   "t_e2e": 11.910155296325684,
+   "t_loop": 9.221222639083862,
+   "t_queue": 7.650965213775635,
+   "t_build": 1.1,
+   "client": {
+    "pre": [
+     0.0,
+     424
+    ],
+    "during": [
+     0.1622,
+     222
+    ],
+    "after": [
+     0.0,
+     276
+    ],
+    "p95_after": 3.5
+   }
+  },
+  {
+   "family": "portscan",
+   "mode": "jenkins0",
+   "rep": 0,
+   "detected": true,
+   "cls": "portscan",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03198798363995004,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.588777780532837,
+   "t_dispatch": 0.5321071147918701,
+   "t_action": 0.12474679946899414,
+   "t_e2e": 2.245631694793701,
+   "t_loop": 0.7796342372894287,
+   "t_queue": 0.011547327041625977,
+   "t_build": 0.764,
+   "client": {
+    "pre": [
+     0.0,
+     404
+    ],
+    "during": [
+     0.0,
+     52
+    ],
+    "after": [
+     0.0,
+     241
+    ],
+    "p95_after": 2.4
+   }
+  },
+  {
+   "family": "miner",
+   "mode": "jenkins0",
+   "rep": 0,
+   "detected": true,
+   "cls": "miner",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-c",
+    "cpu": 0.033988540031120285,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-c",
+   "t_detect": 3.5198464393615723,
+   "t_dispatch": 0.4768824577331543,
+   "t_action": 3.0814363956451416,
+   "t_e2e": 7.078165292739868,
+   "t_loop": 4.090562105178833,
+   "t_queue": 0.0039234161376953125,
+   "t_build": 3.963,
+   "handover": {
+    "t_confirm": 1797714003.018993,
+    "t_cordon": 1797714003.2527752,
+    "t_drain": 1797714003.4139097,
+    "n_drain": 2613,
+    "t_patch": 1797714003.5374722,
+    "t_running": 1797714005.1986547,
+    "bytes": 455191,
+    "t_export": 1797714005.2082076,
+    "t_import": 1797714005.2428849,
+    "t_ready": 1797714006.0731728,
+    "t_verified": 1797714006.0973818
+   },
+   "client": {
+    "pre": [
+     0.0,
+     387
+    ],
+    "during": [
+     0.184,
+     125
+    ],
+    "after": [
+     0.0,
+     296
+    ],
+    "p95_after": 2.9
+   }
+  },
+  {
+   "family": "slowconn",
+   "mode": "jenkins0",
+   "rep": 0,
+   "detected": true,
+   "cls": "slowconn",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.025991474373235082,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 2.8827333450317383,
+   "t_dispatch": 0.46606898307800293,
+   "t_action": 0.13263440132141113,
+   "t_e2e": 3.4814367294311523,
+   "t_loop": 1.0241096019744873,
+   "t_queue": 0.00852060317993164,
+   "t_build": 0.703,
+   "client": {
+    "pre": [
+     0.0,
+     407
+    ],
+    "during": [
+     1.0,
+     74
+    ],
+    "after": [
+     0.0236,
+     254
+    ],
+    "p95_after": 2.3
+   }
+  },
+  {
+   "family": "synflood-low",
+   "mode": "jenkins0",
+   "rep": 0,
+   "detected": true,
+   "cls": "synflood-low",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03598084420559145,
+    "ck": 6.996275262198331,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.2552590370178223,
+   "t_dispatch": 0.43992161750793457,
+   "t_action": 0.1394670009613037,
+   "t_e2e": 1.8346476554870605,
+   "t_loop": 1.027052879333496,
+   "t_queue": 0.005758523941040039,
+   "t_build": 0.703,
+   "client": {
+    "pre": [
+     0.0,
+     388
+    ],
+    "during": [
+     0.0,
+     44
+    ],
+    "after": [
+     0.0,
+     263
+    ],
+    "p95_after": 2.8
+   }
+  },
+  {
+   "family": "httpflood",
+   "mode": "jenkins0",
+   "rep": 0,
+   "detected": true,
+   "cls": "httpflood",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03798572514057982,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 3.67529296875,
+   "t_dispatch": 0.6563327312469482,
+   "t_action": 0.18589043617248535,
+   "t_e2e": 4.517516136169434,
+   "t_loop": 1.5390222072601318,
+   "t_queue": 0.005395412445068359,
+   "t_build": 1.169,
+   "client": {
+    "pre": [
+     0.0,
+     425
+    ],
+    "during": [
+     0.3627,
+     102
+    ],
+    "after": [
+     0.0,
+     280
+    ],
+    "p95_after": 3.6
+   }
+  },
+  {
+   "family": "synflood-high",
+   "mode": "jenkins0",
+   "rep": 0,
+   "detected": true,
+   "cls": "synflood-high",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-b",
+    "cpu": 0.035986913861984646,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-b",
+   "t_detect": 1.3382749557495117,
+   "t_dispatch": 0.546825647354126,
+   "t_action": 3.0893869400024414,
+   "t_e2e": 4.974487543106079,
+   "t_loop": 4.063710451126099,
+   "t_queue": 0.0054094791412353516,
+   "t_build": 4.041,
+   "handover": {
+    "t_confirm": 1797714331.5054748,
+    "t_cordon": 1797714331.7608044,
+    "t_drain": 1797714331.8865225,
+    "n_drain": 1969,
+    "t_patch": 1797714332.0270524,
+    "t_running": 1797714334.0183332,
+    "bytes": 342683,
+    "t_export": 1797714334.0283875,
+    "t_import": 1797714334.0396943,
+    "t_ready": 1797714334.5868566,
+    "t_verified": 1797714334.593304
+   },
+   "client": {
+    "pre": [
+     0.0,
+     428
+    ],
+    "during": [
+     0.1538,
+     78
+    ],
+    "after": [
+     0.0,
+     268
+    ],
+    "p95_after": 2.8
+   }
+  },
+  {
+   "family": "slowconn",
+   "mode": "jenkins0",
+   "rep": 1,
+   "detected": true,
+   "cls": "slowconn",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03598611451918175,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 3.4152886867523193,
+   "t_dispatch": 0.5173025131225586,
+   "t_action": 0.22088265419006348,
+   "t_e2e": 4.153473854064941,
+   "t_loop": 1.0881948471069336,
+   "t_queue": 0.006170749664306641,
+   "t_build": 1.007,
+   "client": {
+    "pre": [
+     0.0,
+     374
+    ],
+    "during": [
+     0.9865,
+     74
+    ],
+    "after": [
+     0.0283,
+     247
+    ],
+    "p95_after": 2.9
+   }
+  },
+  {
+   "family": "portscan",
+   "mode": "jenkins0",
+   "rep": 1,
+   "detected": true,
+   "cls": "portscan",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03797954287927806,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.6455109119415283,
+   "t_dispatch": 0.6567549705505371,
+   "t_action": 0.12183666229248047,
+   "t_e2e": 2.424102544784546,
+   "t_loop": 1.5383598804473877,
+   "t_queue": 0.006136894226074219,
+   "t_build": 1.1,
+   "client": {
+    "pre": [
+     0.0,
+     403
+    ],
+    "during": [
+     0.0,
+     48
+    ],
+    "after": [
+     0.0,
+     286
+    ],
+    "p95_after": 2.5
+   }
+  },
+  {
+   "family": "synflood-low",
+   "mode": "jenkins0",
+   "rep": 1,
+   "detected": true,
+   "cls": "synflood-low",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.04597523611702079,
+    "ck": 7.595908575855596,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.2880547046661377,
+   "t_dispatch": 0.49011874198913574,
+   "t_action": 0.1536853313446045,
+   "t_e2e": 1.931858777999878,
+   "t_loop": 0.7763609886169434,
+   "t_queue": 0.005831718444824219,
+   "t_build": 0.764,
+   "client": {
+    "pre": [
+     0.0,
+     385
+    ],
+    "during": [
+     0.0,
+     43
+    ],
+    "after": [
+     0.0,
+     269
+    ],
+    "p95_after": 3.4
+   }
+  },
+  {
+   "family": "miner",
+   "mode": "jenkins0",
+   "rep": 1,
+   "detected": true,
+   "cls": "miner",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-b",
+    "cpu": 0.03198682640935431,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-b",
+   "t_detect": 3.203278064727783,
+   "t_dispatch": 0.4675872325897217,
+   "t_action": 2.679485559463501,
+   "t_e2e": 6.350350856781006,
+   "t_loop": 3.5823166370391846,
+   "t_queue": 0.00751948356628418,
+   "t_build": 3.518,
+   "handover": {
+    "t_confirm": 1797714671.7211058,
+    "t_cordon": 1797714671.9265742,
+    "t_drain": 1797714672.0446017,
+    "n_drain": 1969,
+    "t_patch": 1797714672.148043,
+    "t_running": 1797714673.5893826,
+    "bytes": 342728,
+    "t_export": 1797714673.6352143,
+    "t_import": 1797714673.6455698,
+    "t_ready": 1797714674.3936722,
+    "t_verified": 1797714674.3996155
+   },
+   "client": {
+    "pre": [
+     0.0,
+     418
+    ],
+    "during": [
+     0.1806,
+     144
+    ],
+    "after": [
+     0.0,
+     242
+    ],
+    "p95_after": 3.0
+   }
+  },
+  {
+   "family": "httpflood",
+   "mode": "jenkins0",
+   "rep": 1,
+   "detected": true,
+   "cls": "httpflood",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.037984678630993855,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 2.9196488857269287,
+   "t_dispatch": 0.5672667026519775,
+   "t_action": 0.13344311714172363,
+   "t_e2e": 3.62035870552063,
+   "t_loop": 1.283219337463379,
+   "t_queue": 0.0077362060546875,
+   "t_build": 0.792,
+   "client": {
+    "pre": [
+     0.0,
+     399
+    ],
+    "during": [
+     0.2877,
+     73
+    ],
+    "after": [
+     0.0,
+     286
+    ],
+    "p95_after": 3.5
+   }
+  },
+  {
+   "family": "synflood-high",
+   "mode": "jenkins0",
+   "rep": 1,
+   "detected": true,
+   "cls": "synflood-high",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-c",
+    "cpu": 0.03398185659178457,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-c",
+   "t_detect": 1.5083980560302734,
+   "t_dispatch": 0.553358793258667,
+   "t_action": 2.929356336593628,
+   "t_e2e": 4.991113185882568,
+   "t_loop": 4.067086458206177,
+   "t_queue": 0.005834341049194336,
+   "t_build": 4.031,
+   "handover": {
+    "t_confirm": 1797714834.056556,
+    "t_cordon": 1797714834.243809,
+    "t_drain": 1797714834.351162,
+    "n_drain": 812,
+    "t_patch": 1797714834.456209,
+    "t_running": 1797714835.9012954,
+    "bytes": 140878,
+    "t_export": 1797714835.9039588,
+    "t_import": 1797714835.907435,
+    "t_ready": 1797714836.978796,
+    "t_verified": 1797714836.9847813
+   },
+   "client": {
+    "pre": [
+     0.0,
+     400
+    ],
+    "during": [
+     0.1771,
+     96
+    ],
+    "after": [
+     0.0,
+     278
+    ],
+    "p95_after": 2.8
+   }
+  },
+  {
+   "family": "synflood-low",
+   "mode": "jenkins0",
+   "rep": 2,
+   "detected": true,
+   "cls": "synflood-low",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.0379810054404707,
+    "ck": 4.597700658583297,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.499730110168457,
+   "t_dispatch": 0.45064330101013184,
+   "t_action": 0.18275737762451172,
+   "t_e2e": 2.1331307888031006,
+   "t_loop": 1.0311477184295654,
+   "t_queue": 0.0038232803344726562,
+   "t_build": 0.932,
+   "client": {
+    "pre": [
+     0.0,
+     398
+    ],
+    "during": [
+     0.0,
+     35
+    ],
+    "after": [
+     0.0,
+     253
+    ],
+    "p95_after": 2.7
+   }
+  },
+  {
+   "family": "portscan",
+   "mode": "jenkins0",
+   "rep": 2,
+   "detected": true,
+   "cls": "portscan",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.031984865864564255,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.7529091835021973,
+   "t_dispatch": 0.7989914417266846,
+   "t_action": 0.1206514835357666,
+   "t_e2e": 2.6725521087646484,
+   "t_loop": 1.291139841079712,
+   "t_queue": 0.007366180419921875,
+   "t_build": 1.046,
+   "client": {
+    "pre": [
+     0.0,
+     412
+    ],
+    "during": [
+     0.0,
+     69
+    ],
+    "after": [
+     0.0,
+     254
+    ],
+    "p95_after": 2.6
+   }
+  },
+  {
+   "family": "synflood-high",
+   "mode": "jenkins0",
+   "rep": 2,
+   "detected": true,
+   "cls": "synflood-low",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03598725350765915,
+    "ck": 7.1974507015318405,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.2637739181518555,
+   "t_dispatch": 0.6027557849884033,
+   "t_action": 0.12357950210571289,
+   "t_e2e": 1.9901092052459717,
+   "t_loop": 1.0228519439697266,
+   "t_queue": 0.00664210319519043,
+   "t_build": 0.848,
+   "client": {
+    "pre": [
+     0.0,
+     432
+    ],
+    "during": [
+     0.0,
+     33
+    ],
+    "after": [
+     0.0,
+     254
+    ],
+    "p95_after": 2.8
+   }
+  },
+  {
+   "family": "httpflood",
+   "mode": "jenkins0",
+   "rep": 2,
+   "detected": true,
+   "cls": "httpflood",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03598863445634815,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 3.480393886566162,
+   "t_dispatch": 0.5185742378234863,
+   "t_action": 0.20480751991271973,
+   "t_e2e": 4.203775644302368,
+   "t_loop": 1.016794204711914,
+   "t_queue": 0.004167318344116211,
+   "t_build": 0.994,
+   "client": {
+    "pre": [
+     0.0,
+     435
+    ],
+    "during": [
+     0.0682,
+     88
+    ],
+    "after": [
+     0.0,
+     271
+    ],
+    "p95_after": 2.6
+   }
+  },
+  {
+   "family": "miner",
+   "mode": "jenkins0",
+   "rep": 2,
+   "detected": true,
+   "cls": "miner",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-c",
+    "cpu": 0.029990025499922662,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-c",
+   "t_detect": 2.8172831535339355,
+   "t_dispatch": 0.6450419425964355,
+   "t_action": 2.4601664543151855,
+   "t_e2e": 5.922491550445557,
+   "t_loop": 3.551633834838867,
+   "t_queue": 0.004912137985229492,
+   "t_build": 3.419,
+   "handover": {
+    "t_confirm": 1797715261.5241756,
+    "t_cordon": 1797715261.7233374,
+    "t_drain": 1797715261.8371258,
+    "n_drain": 2610,
+    "t_patch": 1797715261.9560282,
+    "t_running": 1797715263.4730828,
+    "bytes": 454646,
+    "t_export": 1797715263.4807224,
+    "t_import": 1797715263.4908721,
+    "t_ready": 1797715263.9694097,
+    "t_verified": 1797715263.9787302
+   },
+   "client": {
+    "pre": [
+     0.0,
+     455
+    ],
+    "during": [
+     0.0811,
+     111
+    ],
+    "after": [
+     0.0,
+     275
+    ],
+    "p95_after": 2.6
+   }
+  },
+  {
+   "family": "slowconn",
+   "mode": "jenkins0",
+   "rep": 2,
+   "detected": true,
+   "cls": "slowconn",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.02798684166627746,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 2.8742074966430664,
+   "t_dispatch": 0.4593474864959717,
+   "t_action": 0.1186215877532959,
+   "t_e2e": 3.452176570892334,
+   "t_loop": 1.0186936855316162,
+   "t_queue": 0.003092050552368164,
+   "t_build": 0.723,
+   "client": {
+    "pre": [
+     0.0,
+     397
+    ],
+    "during": [
+     0.9841,
+     63
+    ],
+    "after": [
+     0.0414,
+     266
+    ],
+    "p95_after": 2.7
+   }
+  },
+  {
+   "family": "miner",
+   "mode": "inline",
+   "rep": 0,
+   "detected": true,
+   "cls": "miner",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-c",
+    "cpu": 0.031984771349815,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-c",
+   "t_detect": 3.5085458755493164,
+   "t_dispatch": 0.006773710250854492,
+   "t_action": 3.1056714057922363,
+   "t_e2e": 6.620990991592407,
+   "t_loop": 3.1124489307403564,
+   "handover": {
+    "t_confirm": 1797715441.4886017,
+    "t_cordon": 1797715441.7815285,
+    "t_drain": 1797715441.9255733,
+    "n_drain": 770,
+    "t_patch": 1797715442.0465891,
+    "t_running": 1797715444.0694737,
+    "bytes": 133568,
+    "t_export": 1797715444.078116,
+    "t_import": 1797715444.0865557,
+    "t_ready": 1797715444.5861857,
+    "t_verified": 1797715444.5932093
+   },
+   "client": {
+    "pre": [
+     0.0,
+     396
+    ],
+    "during": [
+     0.1626,
+     123
+    ],
+    "after": [
+     0.0,
+     272
+    ],
+    "p95_after": 2.9
+   }
+  },
+  {
+   "family": "httpflood",
+   "mode": "inline",
+   "rep": 0,
+   "detected": true,
+   "cls": "httpflood",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03598684867819457,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 3.0308361053466797,
+   "t_dispatch": 1.1682510375976562e-05,
+   "t_action": 0.14350390434265137,
+   "t_e2e": 3.174351692199707,
+   "t_loop": 0.14351963996887207,
+   "client": {
+    "pre": [
+     0.0,
+     380
+    ],
+    "during": [
+     0.0,
+     65
+    ],
+    "after": [
+     0.0,
+     258
+    ],
+    "p95_after": 3.1
+   }
+  },
+  {
+   "family": "portscan",
+   "mode": "inline",
+   "rep": 0,
+   "detected": true,
+   "cls": "portscan",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03398707871539125,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.5168344974517822,
+   "t_dispatch": 7.152557373046875e-06,
+   "t_action": 0.11771965026855469,
+   "t_e2e": 1.63456130027771,
+   "t_loop": 0.11773204803466797,
+   "client": {
+    "pre": [
+     0.0,
+     367
+    ],
+    "during": [
+     0.0,
+     31
+    ],
+    "after": [
+     0.0,
+     294
+    ],
+    "p95_after": 2.5
+   }
+  },
+  {
+   "family": "slowconn",
+   "mode": "inline",
+   "rep": 0,
+   "detected": true,
+   "cls": "slowconn",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.0439828716224414,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 2.9618961811065674,
+   "t_dispatch": 1.0013580322265625e-05,
+   "t_action": 0.17430400848388672,
+   "t_e2e": 3.1362102031707764,
+   "t_loop": 0.1743180751800537,
+   "client": {
+    "pre": [
+     0.0,
+     433
+    ],
+    "during": [
+     1.0,
+     58
+    ],
+    "after": [
+     0.0217,
+     277
+    ],
+    "p95_after": 2.9
+   }
+  },
+  {
+   "family": "synflood-high",
+   "mode": "inline",
+   "rep": 0,
+   "detected": true,
+   "cls": "synflood-high",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-b",
+    "cpu": 0.033989586682584956,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-b",
+   "t_detect": 1.4190165996551514,
+   "t_dispatch": 8.106231689453125e-06,
+   "t_action": 3.1213958263397217,
+   "t_e2e": 4.5404205322265625,
+   "t_loop": 3.121408700942993,
+   "handover": {
+    "t_confirm": 1797715769.7617698,
+    "t_cordon": 1797715770.0118265,
+    "t_drain": 1797715770.1359913,
+    "n_drain": 1968,
+    "t_patch": 1797715770.2680967,
+    "t_running": 1797715771.9595108,
+    "bytes": 342587,
+    "t_export": 1797715771.9662628,
+    "t_import": 1797715772.003984,
+    "t_ready": 1797715772.8691316,
+    "t_verified": 1797715772.8808722
+   },
+   "client": {
+    "pre": [
+     0.0,
+     380
+    ],
+    "during": [
+     0.2386,
+     88
+    ],
+    "after": [
+     0.0,
+     276
+    ],
+    "p95_after": 2.3
+   }
+  },
+  {
+   "family": "synflood-low",
+   "mode": "inline",
+   "rep": 0,
+   "detected": true,
+   "cls": "synflood-low",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03198944897563149,
+    "ck": 8.197296300005572,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.317399024963379,
+   "t_dispatch": 1.2636184692382812e-05,
+   "t_action": 0.1355128288269043,
+   "t_e2e": 1.4529244899749756,
+   "t_loop": 0.13553166389465332,
+   "client": {
+    "pre": [
+     0.0,
+     377
+    ],
+    "during": [
+     0.0,
+     24
+    ],
+    "after": [
+     0.0,
+     240
+    ],
+    "p95_after": 2.8
+   }
+  },
+  {
+   "family": "slowconn",
+   "mode": "inline",
+   "rep": 1,
+   "detected": true,
+   "cls": "slowconn",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.04197767357964003,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 2.661121368408203,
+   "t_dispatch": 9.5367431640625e-06,
+   "t_action": 0.16941452026367188,
+   "t_e2e": 2.830545425415039,
+   "t_loop": 0.16942977905273438,
+   "client": {
+    "pre": [
+     0.0,
+     420
+    ],
+    "during": [
+     0.963,
+     54
+    ],
+    "after": [
+     0.0504,
+     278
+    ],
+    "p95_after": 2.9
+   }
+  },
+  {
+   "family": "synflood-high",
+   "mode": "inline",
+   "rep": 1,
+   "detected": true,
+   "cls": "synflood-low",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.037978657794851746,
+    "ck": 11.193709665851019,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.1707544326782227,
+   "t_dispatch": 1.1205673217773438e-05,
+   "t_action": 0.18340134620666504,
+   "t_e2e": 1.3541669845581055,
+   "t_loop": 0.18341827392578125,
+   "client": {
+    "pre": [
+     0.0,
+     428
+    ],
+    "during": [
+     0.0,
+     30
+    ],
+    "after": [
+     0.0,
+     242
+    ],
+    "p95_after": 2.7
+   }
+  },
+  {
+   "family": "httpflood",
+   "mode": "inline",
+   "rep": 1,
+   "detected": true,
+   "cls": "httpflood",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03798139282084258,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 3.529005527496338,
+   "t_dispatch": 8.58306884765625e-06,
+   "t_action": 0.2035515308380127,
+   "t_e2e": 3.7325656414031982,
+   "t_loop": 0.2035655975341797,
+   "client": {
+    "pre": [
+     0.0,
+     412
+    ],
+    "during": [
+     0.8132,
+     91
+    ],
+    "after": [
+     0.015,
+     266
+    ],
+    "p95_after": 2.9
+   }
+  },
+  {
+   "family": "synflood-low",
+   "mode": "inline",
+   "rep": 1,
+   "detected": true,
+   "cls": "synflood-low",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.04598143773785141,
+    "ck": 8.79644895854554,
+    "rst": 0.0,
+    "est": 1,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 2.077122926712036,
+   "t_dispatch": 9.059906005859375e-06,
+   "t_action": 0.1334829330444336,
+   "t_e2e": 2.2106149196624756,
+   "t_loop": 0.1334986686706543,
+   "client": {
+    "pre": [
+     0.0,
+     383
+    ],
+    "during": [
+     0.0,
+     52
+    ],
+    "after": [
+     0.0,
+     278
+    ],
+    "p95_after": 3.0
+   }
+  },
+  {
+   "family": "portscan",
+   "mode": "inline",
+   "rep": 1,
+   "detected": true,
+   "cls": "portscan",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03996617890467599,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.474086046218872,
+   "t_dispatch": 1.239776611328125e-05,
+   "t_action": 0.17089581489562988,
+   "t_e2e": 1.6449942588806152,
+   "t_loop": 0.1709141731262207,
+   "client": {
+    "pre": [
+     0.0,
+     440
+    ],
+    "during": [
+     0.0,
+     42
+    ],
+    "after": [
+     0.0,
+     265
+    ],
+    "p95_after": 2.7
+   }
+  },
+  {
+   "family": "miner",
+   "mode": "inline",
+   "rep": 1,
+   "detected": true,
+   "cls": "miner",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-b",
+    "cpu": 0.03398682113506936,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-b",
+   "t_detect": 2.8922669887542725,
+   "t_dispatch": 8.344650268554688e-06,
+   "t_action": 2.652567148208618,
+   "t_e2e": 5.544842481613159,
+   "t_loop": 2.652578830718994,
+   "handover": {
+    "t_confirm": 1797716366.3370104,
+    "t_cordon": 1797716366.5943468,
+    "t_drain": 1797716366.7250571,
+    "n_drain": 3715,
+    "t_patch": 1797716366.8424635,
+    "t_running": 1797716368.4411614,
+    "bytes": 647669,
+    "t_export": 1797716368.4634378,
+    "t_import": 1797716368.478611,
+    "t_ready": 1797716368.9795752,
+    "t_verified": 1797716368.9886286
+   },
+   "client": {
+    "pre": [
+     0.0,
+     373
+    ],
+    "during": [
+     0.2124,
+     113
+    ],
+    "after": [
+     0.0,
+     261
+    ],
+    "p95_after": 3.0
+   }
+  },
+  {
+   "family": "slowconn",
+   "mode": "inline",
+   "rep": 2,
+   "detected": true,
+   "cls": "slowconn",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.039984251503113986,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 3.3030786514282227,
+   "t_dispatch": 1.1205673217773438e-05,
+   "t_action": 0.15171480178833008,
+   "t_e2e": 3.4548046588897705,
+   "t_loop": 0.15173053741455078,
+   "client": {
+    "pre": [
+     0.0,
+     395
+    ],
+    "during": [
+     0.9718,
+     71
+    ],
+    "after": [
+     0.0597,
+     268
+    ],
+    "p95_after": 2.9
+   }
+  },
+  {
+   "family": "httpflood",
+   "mode": "inline",
+   "rep": 2,
+   "detected": true,
+   "cls": "httpflood",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.04198279971050678,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "contain",
+   "ok": true,
+   "tier": "minor",
+   "target": null,
+   "t_detect": 2.7631962299346924,
+   "t_dispatch": 9.775161743164062e-06,
+   "t_action": 0.1853923797607422,
+   "t_e2e": 2.9485983848571777,
+   "t_loop": 0.18540692329406738,
+   "client": {
+    "pre": [
+     0.0,
+     438
+    ],
+    "during": [
+     0.9846,
+     65
+    ],
+    "after": [
+     0.0296,
+     270
+    ],
+    "p95_after": 3.0
+   }
+  },
+  {
+   "family": "synflood-high",
+   "mode": "inline",
+   "rep": 2,
+   "detected": true,
+   "cls": "synflood-low",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.035980648720887944,
+    "ck": 9.594839658903467,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.1828970909118652,
+   "t_dispatch": 6.9141387939453125e-06,
+   "t_action": 0.12576007843017578,
+   "t_e2e": 1.308664083480835,
+   "t_loop": 0.12577414512634277,
+   "client": {
+    "pre": [
+     0.0,
+     421
+    ],
+    "during": [
+     0.0,
+     26
+    ],
+    "after": [
+     0.0,
+     283
+    ],
+    "p95_after": 2.7
+   }
+  },
+  {
+   "family": "miner",
+   "mode": "inline",
+   "rep": 2,
+   "detected": true,
+   "cls": "miner",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-b",
+    "cpu": 0.045978645705739306,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "migrate",
+   "ok": true,
+   "tier": "severe",
+   "target": "node-b",
+   "t_detect": 3.6748523712158203,
+   "t_dispatch": 7.152557373046875e-06,
+   "t_action": 2.440617322921753,
+   "t_e2e": 6.115476846694946,
+   "t_loop": 2.4406280517578125,
+   "handover": {
+    "t_confirm": 1797716697.2354443,
+    "t_cordon": 1797716697.467904,
+    "t_drain": 1797716697.5849402,
+    "n_drain": 2014,
+    "t_patch": 1797716697.694347,
+    "t_running": 1797716699.1768658,
+    "bytes": 350583,
+    "t_export": 1797716699.1842337,
+    "t_import": 1797716699.190828,
+    "t_ready": 1797716699.6658523,
+    "t_verified": 1797716699.6742926
+   },
+   "client": {
+    "pre": [
+     0.0,
+     391
+    ],
+    "during": [
+     0.1016,
+     128
+    ],
+    "after": [
+     0.0,
+     256
+    ],
+    "p95_after": 3.1
+   }
+  },
+  {
+   "family": "portscan",
+   "mode": "inline",
+   "rep": 2,
+   "detected": true,
+   "cls": "portscan",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03197411763091555,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.9614768028259277,
+   "t_dispatch": 1.0967254638671875e-05,
+   "t_action": 0.16866517066955566,
+   "t_e2e": 2.130152940750122,
+   "t_loop": 0.16868257522583008,
+   "client": {
+    "pre": [
+     0.0,
+     413
+    ],
+    "during": [
+     0.0,
+     28
+    ],
+    "after": [
+     0.0,
+     262
+    ],
+    "p95_after": 2.3
+   }
+  },
+  {
+   "family": "synflood-low",
+   "mode": "inline",
+   "rep": 2,
+   "detected": true,
+   "cls": "synflood-low",
+   "lost": 0,
+   "verify": true,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03797854014869879,
+    "ck": 9.394691510467576,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "action": "isolate",
+   "ok": true,
+   "tier": "moderate",
+   "target": null,
+   "t_detect": 1.3644721508026123,
+   "t_dispatch": 8.821487426757812e-06,
+   "t_action": 0.1482992172241211,
+   "t_e2e": 1.5127801895141602,
+   "t_loop": 0.1483147144317627,
+   "client": {
+    "pre": [
+     0.0,
+     393
+    ],
+    "during": [
+     0.0,
+     30
+    ],
+    "after": [
+     0.0,
+     272
+    ],
+    "p95_after": 3.1
+   }
+  }
+ ],
+ "attack_agg": {
+  "portscan|jenkins": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 1.42,
+   "t_dispatch": 10.223,
+   "t_action": 0.126,
+   "t_e2e": 11.993,
+   "t_loop": 10.734,
+   "t_queue": 9.636
+  },
+  "httpflood|jenkins": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 3.457,
+   "t_dispatch": 7.852,
+   "t_action": 0.151,
+   "t_e2e": 11.667,
+   "t_loop": 8.409,
+   "t_queue": 7.368
+  },
+  "slowconn|jenkins": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 2.535,
+   "t_dispatch": 7.506,
+   "t_action": 0.14,
+   "t_e2e": 10.547,
+   "t_loop": 8.166,
+   "t_queue": 6.972
+  },
+  "miner|jenkins": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 3.635,
+   "t_dispatch": 6.849,
+   "t_action": 3.203,
+   "t_e2e": 13.688,
+   "t_loop": 10.457,
+   "t_queue": 6.187
+  },
+  "synflood-high|jenkins": {
+   "n": 3,
+   "detected": 3,
+   "correct": 2,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 1.687,
+   "t_dispatch": 6.241,
+   "t_action": 2.589,
+   "t_e2e": 10.727,
+   "t_loop": 9.428,
+   "t_queue": 5.624
+  },
+  "synflood-low|jenkins": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 1.219,
+   "t_dispatch": 8.208,
+   "t_action": 0.121,
+   "t_e2e": 9.521,
+   "t_loop": 8.909,
+   "t_queue": 7.743
+  },
+  "portscan|jenkins0": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 1.646,
+   "t_dispatch": 0.657,
+   "t_action": 0.122,
+   "t_e2e": 2.424,
+   "t_loop": 1.291,
+   "t_queue": 0.007
+  },
+  "miner|jenkins0": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 3.203,
+   "t_dispatch": 0.477,
+   "t_action": 2.679,
+   "t_e2e": 6.35,
+   "t_loop": 3.582,
+   "t_queue": 0.005
+  },
+  "slowconn|jenkins0": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 2.883,
+   "t_dispatch": 0.466,
+   "t_action": 0.133,
+   "t_e2e": 3.481,
+   "t_loop": 1.024,
+   "t_queue": 0.006
+  },
+  "synflood-low|jenkins0": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 1.288,
+   "t_dispatch": 0.451,
+   "t_action": 0.154,
+   "t_e2e": 1.932,
+   "t_loop": 1.027,
+   "t_queue": 0.006
+  },
+  "httpflood|jenkins0": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 3.48,
+   "t_dispatch": 0.567,
+   "t_action": 0.186,
+   "t_e2e": 4.204,
+   "t_loop": 1.283,
+   "t_queue": 0.005
+  },
+  "synflood-high|jenkins0": {
+   "n": 3,
+   "detected": 3,
+   "correct": 2,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 1.338,
+   "t_dispatch": 0.553,
+   "t_action": 2.929,
+   "t_e2e": 4.974,
+   "t_loop": 4.064,
+   "t_queue": 0.006
+  },
+  "miner|inline": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 3.509,
+   "t_dispatch": 0.0,
+   "t_action": 2.653,
+   "t_e2e": 6.115,
+   "t_loop": 2.653,
+   "t_queue": null
+  },
+  "httpflood|inline": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 3.031,
+   "t_dispatch": 0.0,
+   "t_action": 0.185,
+   "t_e2e": 3.174,
+   "t_loop": 0.185,
+   "t_queue": null
+  },
+  "portscan|inline": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 1.517,
+   "t_dispatch": 0.0,
+   "t_action": 0.169,
+   "t_e2e": 1.645,
+   "t_loop": 0.169,
+   "t_queue": null
+  },
+  "slowconn|inline": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 2.962,
+   "t_dispatch": 0.0,
+   "t_action": 0.169,
+   "t_e2e": 3.136,
+   "t_loop": 0.169,
+   "t_queue": null
+  },
+  "synflood-high|inline": {
+   "n": 3,
+   "detected": 3,
+   "correct": 1,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 1.183,
+   "t_dispatch": 0.0,
+   "t_action": 0.183,
+   "t_e2e": 1.354,
+   "t_loop": 0.183,
+   "t_queue": null
+  },
+  "synflood-low|inline": {
+   "n": 3,
+   "detected": 3,
+   "correct": 3,
+   "ok": 3,
+   "lost": 0,
+   "t_detect": 1.364,
+   "t_dispatch": 0.0,
+   "t_action": 0.136,
+   "t_e2e": 1.513,
+   "t_loop": 0.136,
+   "t_queue": null
+  }
+ },
+ "dispatch_by_mode": {
+  "jenkins": {
+   "n": 18,
+   "median": 7.458,
+   "p90": 10.257,
+   "max": 10.447
+  },
+  "jenkins0": {
+   "n": 18,
+   "median": 0.525,
+   "p90": 0.657,
+   "max": 0.799
+  },
+  "inline": {
+   "n": 18,
+   "median": 0.0,
+   "p90": 0.0,
+   "max": 0.007
+  }
+ },
+ "detect_by_family": {
+  "portscan": {
+   "n": 9,
+   "median": 1.589,
+   "min": 1.3,
+   "max": 2.13
+  },
+  "httpflood": {
+   "n": 9,
+   "median": 3.457,
+   "min": 2.76,
+   "max": 3.68
+  },
+  "slowconn": {
+   "n": 9,
+   "median": 2.883,
+   "min": 2.19,
+   "max": 3.42
+  },
+  "miner": {
+   "n": 9,
+   "median": 3.509,
+   "min": 2.82,
+   "max": 3.67
+  },
+  "synflood-high": {
+   "n": 9,
+   "median": 1.338,
+   "min": 1.13,
+   "max": 1.87
+  },
+  "synflood-low": {
+   "n": 9,
+   "median": 1.317,
+   "min": 1.19,
+   "max": 2.08
+  }
+ },
+ "baseline": [
+  {
+   "family": "slowconn",
+   "mode": "none",
+   "rep": 0,
+   "t_onset": 1797719621.8085005,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.0,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 301,
+    "nproc": 2
+   },
+   "t_attack_end": 1797719666.8245928,
+   "acked": 240,
+   "client_bad": 1.0
+  },
+  {
+   "family": "httpflood",
+   "mode": "none",
+   "rep": 0,
+   "t_onset": 1797719701.7714596,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.4897832218234554,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 69,
+    "nproc": 2
+   },
+   "t_attack_end": 1797719746.7854648,
+   "acked": 470,
+   "client_bad": 0.5861
+  },
+  {
+   "family": "synflood-low",
+   "mode": "none",
+   "rep": 0,
+   "t_onset": 1797719781.7264035,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.035981190595984223,
+    "ck": 1006.4738591710047,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "t_attack_end": 1797719826.7408292,
+   "acked": 622,
+   "client_bad": 0.0
+  },
+  {
+   "family": "miner",
+   "mode": "none",
+   "rep": 0,
+   "t_onset": 1797719861.7481198,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.49972382549583927,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 3
+   },
+   "t_attack_end": 1797719906.7625833,
+   "acked": 647,
+   "client_bad": 0.0
+  },
+  {
+   "family": "portscan",
+   "mode": "none",
+   "rep": 0,
+   "t_onset": 1797719941.672262,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03198772443741386,
+    "ck": 0.0,
+    "rst": 56998.72625175123,
+    "est": 0,
+    "nproc": 2
+   },
+   "t_attack_end": 1797719986.8127172,
+   "acked": 589,
+   "client_bad": 0.0
+  },
+  {
+   "family": "synflood-high",
+   "mode": "none",
+   "rep": 0,
+   "t_onset": 1797720021.7811308,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03798571608748076,
+    "ck": 4001.895152226903,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "t_attack_end": 1797720066.7942307,
+   "acked": 593,
+   "client_bad": 0.0
+  },
+  {
+   "family": "synflood-high",
+   "mode": "none",
+   "rep": 1,
+   "t_onset": 1797720102.250262,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03598319190273855,
+    "ck": 4007.9278581000353,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "t_attack_end": 1797720147.2607982,
+   "acked": 600,
+   "client_bad": 0.0
+  },
+  {
+   "family": "portscan",
+   "mode": "none",
+   "rep": 1,
+   "t_onset": 1797720183.228534,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03598402027221697,
+    "ck": 0.0,
+    "rst": 61032.89660615477,
+    "est": 0,
+    "nproc": 2
+   },
+   "t_attack_end": 1797720228.3646395,
+   "acked": 612,
+   "client_bad": 0.0
+  },
+  {
+   "family": "miner",
+   "mode": "none",
+   "rep": 1,
+   "t_onset": 1797720263.2743623,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.499776320431539,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 3
+   },
+   "t_attack_end": 1797720308.2861419,
+   "acked": 582,
+   "client_bad": 0.0
+  },
+  {
+   "family": "httpflood",
+   "mode": "none",
+   "rep": 1,
+   "t_onset": 1797720343.3867247,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.4997967116379608,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 68,
+    "nproc": 2
+   },
+   "t_attack_end": 1797720388.4030385,
+   "acked": 551,
+   "client_bad": 0.5038
+  },
+  {
+   "family": "slowconn",
+   "mode": "none",
+   "rep": 1,
+   "t_onset": 1797720423.3306267,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.001998591652516392,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 301,
+    "nproc": 2
+   },
+   "t_attack_end": 1797720468.3455095,
+   "acked": 247,
+   "client_bad": 1.0
+  },
+  {
+   "family": "synflood-low",
+   "mode": "none",
+   "rep": 1,
+   "t_onset": 1797720503.134361,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03598636495323423,
+    "ck": 1008.8177641890409,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "t_attack_end": 1797720548.1464796,
+   "acked": 641,
+   "client_bad": 0.0
+  },
+  {
+   "family": "miner",
+   "mode": "none",
+   "rep": 2,
+   "t_onset": 1797720583.1200013,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.4997750341261792,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 1,
+    "nproc": 3
+   },
+   "t_attack_end": 1797720628.1348033,
+   "acked": 582,
+   "client_bad": 0.0
+  },
+  {
+   "family": "httpflood",
+   "mode": "none",
+   "rep": 2,
+   "t_onset": 1797720662.973197,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.501797835830931,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 66,
+    "nproc": 2
+   },
+   "t_attack_end": 1797720707.9826512,
+   "acked": 559,
+   "client_bad": 0.2523
+  },
+  {
+   "family": "synflood-high",
+   "mode": "none",
+   "rep": 2,
+   "t_onset": 1797720742.8172278,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.043978266203358825,
+    "ck": 4010.0182729062844,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "t_attack_end": 1797720787.8330872,
+   "acked": 605,
+   "client_bad": 0.0
+  },
+  {
+   "family": "slowconn",
+   "mode": "none",
+   "rep": 2,
+   "t_onset": 1797720822.9765954,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.0,
+    "ck": 0.0,
+    "rst": 0.0,
+    "est": 301,
+    "nproc": 2
+   },
+   "t_attack_end": 1797720867.9907026,
+   "acked": 245,
+   "client_bad": 1.0
+  },
+  {
+   "family": "synflood-low",
+   "mode": "none",
+   "rep": 2,
+   "t_onset": 1797720902.736764,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.035977313804734935,
+    "ck": 1007.1649125669582,
+    "rst": 0.0,
+    "est": 0,
+    "nproc": 2
+   },
+   "t_attack_end": 1797720947.7481525,
+   "acked": 616,
+   "client_bad": 0.0
+  },
+  {
+   "family": "portscan",
+   "mode": "none",
+   "rep": 2,
+   "t_onset": 1797720982.8376095,
+   "residual": {
+    "node": "node-a",
+    "cpu": 0.03198519514611732,
+    "ck": 0.0,
+    "rst": 63308.0968452417,
+    "est": 0,
+    "nproc": 2
+   },
+   "t_attack_end": 1797721027.9543161,
+   "acked": 552,
+   "client_bad": 0.0
+  }
+ ],
+ "e2e": [
+  {
+   "k": 0,
+   "family": "synflood-high",
+   "variant": "v1-noble-patched",
+   "t_submit": 1797718326.7027543,
+   "ci_build": 52,
+   "ci_result": "SUCCESS",
+   "ci_start": 1797718333.0,
+   "ci_end": 1797718392.424,
+   "stages": {
+    "Declarative: Checkout SCM": {
+     "start": 1797718333.197,
+     "dur": 0.205,
+     "status": "SUCCESS"
+    },
+    "Build": {
+     "start": 1797718333.44,
+     "dur": 0.845,
+     "status": "SUCCESS"
+    },
+    "Scan": {
+     "start": 1797718334.306,
+     "dur": 18.254,
+     "status": "SUCCESS"
+    },
+    "Gate": {
+     "start": 1797718352.569,
+     "dur": 0.31,
+     "status": "SUCCESS"
+    },
+    "Load and deploy": {
+     "start": 1797718352.884,
+     "dur": 38.838,
+     "status": "SUCCESS"
+    },
+    "Arm monitor": {
+     "start": 1797718391.728,
+     "dur": 0.075,
+     "status": "SUCCESS"
+    },
+    "Declarative: Post Actions": {
+     "start": 1797718391.81,
+     "dur": 0.566,
+     "status": "SUCCESS"
+    }
+   },
+   "monitor_build": 10,
+   "t_monitor": 1797718398.1681592,
+   "t_onset": 1797718418.2919793,
+   "event": {
+    "id": "806a5df5c6",
+    "family": "synflood-low",
+    "evidence": {
+     "cookies_per_s": [
+      820.9401649722652,
+      4018.259731604761
+     ]
+    },
+    "node": "node-a",
+    "podip": "10.42.1.228",
+    "t_confirm": 1797718419.5346313,
+    "mode": "jenkins",
+    "t_trigger": 1797718419.5346375,
+    "queue": "http://127.0.0.1:8080/queue/item/223/",
+    "t_done": 1797718429.2407954,
+    "build": 50,
+    "build_start": 1797718428.007,
+    "build_duration": 1.085,
+    "result": "SUCCESS"
+   },
+   "acked": 569,
+   "lost": 0,
+   "response": {
+    "action": "isolate",
+    "ok": true,
+    "family": "synflood-low",
+    "tier": "moderate",
+    "t_action_start": 1797718428.615026,
+    "t_action_end": 1797718428.8031955,
+    "event": "806a5df5c6",
+    "mode": "jenkins",
+    "jenkins_build": "50"
+   }
+  },
+  {
+   "k": 1,
+   "family": "miner",
+   "variant": "v1-noble-patched",
+   "t_submit": 1797718484.9553096,
+   "ci_build": 53,
+   "ci_result": "SUCCESS",
+   "ci_start": 1797718493.011,
+   "ci_end": 1797718552.047,
+   "stages": {
+    "Declarative: Checkout SCM": {
+     "start": 1797718493.202,
+     "dur": 0.195,
+     "status": "SUCCESS"
+    },
+    "Build": {
+     "start": 1797718493.431,
+     "dur": 0.534,
+     "status": "SUCCESS"
+    },
+    "Scan": {
+     "start": 1797718493.971,
+     "dur": 18.249,
+     "status": "SUCCESS"
+    },
+    "Gate": {
+     "start": 1797718512.228,
+     "dur": 0.31,
+     "status": "SUCCESS"
+    },
+    "Load and deploy": {
+     "start": 1797718512.545,
+     "dur": 38.838,
+     "status": "SUCCESS"
+    },
+    "Arm monitor": {
+     "start": 1797718551.391,
+     "dur": 0.034,
+     "status": "SUCCESS"
+    },
+    "Declarative: Post Actions": {
+     "start": 1797718551.431,
+     "dur": 0.554,
+     "status": "SUCCESS"
+    }
+   },
+   "monitor_build": 11,
+   "t_monitor": 1797718558.437138,
+   "t_onset": 1797718578.8243494,
+   "event": {
+    "id": "7c5104c897",
+    "family": "miner",
+    "evidence": {
+     "cpu": [
+      0.3093017984800318,
+      0.4991997196876574,
+      0.5190985122767868
+     ],
+     "nproc": [
+      3,
+      3,
+      3
+     ]
+    },
+    "node": "node-a",
+    "podip": "10.42.1.230",
+    "t_confirm": 1797718581.5989244,
+    "mode": "jenkins",
+    "t_trigger": 1797718581.598929,
+    "queue": "http://127.0.0.1:8080/queue/item/229/",
+    "t_done": 1797718593.3305283,
+    "build": 51,
+    "build_start": 1797718588.018,
+    "build_duration": 5.011,
+    "result": "SUCCESS"
+   },
+   "acked": 555,
+   "lost": 0,
+   "response": {
+    "action": "migrate",
+    "ok": true,
+    "target": "node-b",
+    "handover": {
+     "t_confirm": 1797718588.6557887,
+     "t_cordon": 1797718588.962566,
+     "t_drain": 1797718589.1509876,
+     "n_drain": 222,
+     "t_patch": 1797718589.3328767,
+     "t_running": 1797718591.5841267,
+     "bytes": 38443,
+     "t_export": 1797718591.6307735,
+     "t_import": 1797718591.634462,
+     "t_ready": 1797718592.0764244,
+     "t_verified": 1797718592.0815823
+    },
+    "family": "miner",
+    "tier": "severe",
+    "t_action_start": 1797718588.6556435,
+    "t_action_end": 1797718592.0825524,
+    "event": "7c5104c897",
+    "mode": "jenkins",
+    "jenkins_build": "51"
+   }
+  },
+  {
+   "k": 2,
+   "family": "httpflood",
+   "variant": "v1-noble-patched",
+   "t_submit": 1797718637.467388,
+   "ci_build": 54,
+   "ci_result": "SUCCESS",
+   "ci_start": 1797718643.021,
+   "ci_end": 1797718695.306,
+   "stages": {
+    "Declarative: Checkout SCM": {
+     "start": 1797718643.174,
+     "dur": 0.172,
+     "status": "SUCCESS"
+    },
+    "Build": {
+     "start": 1797718643.375,
+     "dur": 0.53,
+     "status": "SUCCESS"
+    },
+    "Scan": {
+     "start": 1797718643.911,
+     "dur": 18.247,
+     "status": "SUCCESS"
+    },
+    "Gate": {
+     "start": 1797718662.165,
+     "dur": 0.308,
+     "status": "SUCCESS"
+    },
+    "Load and deploy": {
+     "start": 1797718662.481,
+     "dur": 32.21,
+     "status": "SUCCESS"
+    },
+    "Arm monitor": {
+     "start": 1797718694.697,
+     "dur": 0.029,
+     "status": "SUCCESS"
+    },
+    "Declarative: Post Actions": {
+     "start": 1797718694.73,
+     "dur": 0.549,
+     "status": "SUCCESS"
+    }
+   },
+   "monitor_build": 12,
+   "t_monitor": 1797718703.361417,
+   "t_onset": 1797718723.7892294,
+   "event": {
+    "id": "e689e4dcc1",
+    "family": "httpflood",
+    "evidence": {
+     "cpu": [
+      0.45861441567529737,
+      0.5079542818714684,
+      0.48884348062081306
+     ],
+     "estab": [
+      77,
+      87,
+      82
+     ]
+    },
+    "node": "node-a",
+    "podip": "10.42.1.232",
+    "t_confirm": 1797718726.639953,
+    "mode": "jenkins",
+    "t_trigger": 1797718726.6399596,
+    "queue": "http://127.0.0.1:8080/queue/item/235/",
+    "t_done": 1797718734.5649486,
+    "build": 52,
+    "build_start": 1797718733.027,
+    "build_duration": 1.032,
+    "result": "SUCCESS"
+   },
+   "acked": 594,
+   "lost": 0,
+   "response": {
+    "action": "contain",
+    "ok": true,
+    "src": "172.17.0.50",
+    "flows": 60,
+    "total": 60,
+    "sockets_closed": 60,
+    "family": "httpflood",
+    "tier": "minor",
+    "t_action_start": 1797718733.6172059,
+    "t_action_end": 1797718733.7917411,
+    "event": "e689e4dcc1",
+    "mode": "jenkins",
+    "jenkins_build": "52"
+   }
+  },
+  {
+   "k": 3,
+   "family": "portscan",
+   "variant": "v1-noble-patched",
+   "t_submit": 1797718782.336944,
+   "ci_build": 55,
+   "ci_result": "SUCCESS",
+   "ci_start": 1797718788.03,
+   "ci_end": 1797718847.062,
+   "stages": {
+    "Declarative: Checkout SCM": {
+     "start": 1797718788.208,
+     "dur": 0.19,
+     "status": "SUCCESS"
+    },
+    "Build": {
+     "start": 1797718788.453,
+     "dur": 0.543,
+     "status": "SUCCESS"
+    },
+    "Scan": {
+     "start": 1797718789.003,
+     "dur": 18.241,
+     "status": "SUCCESS"
+    },
+    "Gate": {
+     "start": 1797718807.251,
+     "dur": 0.317,
+     "status": "SUCCESS"
+    },
+    "Load and deploy": {
+     "start": 1797718807.576,
+     "dur": 38.849,
+     "status": "SUCCESS"
+    },
+    "Arm monitor": {
+     "start": 1797718846.432,
+     "dur": 0.04,
+     "status": "SUCCESS"
+    },
+    "Declarative: Post Actions": {
+     "start": 1797718846.478,
+     "dur": 0.551,
+     "status": "SUCCESS"
+    }
+   },
+   "monitor_build": 13,
+   "t_monitor": 1797718853.3893278,
+   "t_onset": 1797718873.520209,
+   "event": {
+    "id": "9b4327f1c4",
+    "family": "portscan",
+    "evidence": {
+     "rst_per_s": [
+      24609.372103254762,
+      48046.57995516497
+     ]
+    },
+    "node": "node-a",
+    "podip": "10.42.1.234",
+    "t_confirm": 1797718875.628934,
+    "mode": "jenkins",
+    "t_trigger": 1797718875.6289392,
+    "queue": "http://127.0.0.1:8080/queue/item/241/",
+    "t_done": 1797718884.6487708,
+    "build": 53,
+    "build_start": 1797718883.038,
+    "build_duration": 1.411,
+    "result": "SUCCESS"
+   },
+   "acked": 563,
+   "lost": 0,
+   "response": {
+    "action": "isolate",
+    "ok": true,
+    "family": "portscan",
+    "tier": "moderate",
+    "t_action_start": 1797718883.9799032,
+    "t_action_end": 1797718884.2223306,
+    "event": "9b4327f1c4",
+    "mode": "jenkins",
+    "jenkins_build": "53"
+   }
+  },
+  {
+   "k": 4,
+   "family": "synflood-high",
+   "variant": "v1-noble-patched",
+   "t_submit": 1797718940.142603,
+   "ci_build": 56,
+   "ci_result": "SUCCESS",
+   "ci_start": 1797718948.042,
+   "ci_end": 1797719007.113,
+   "stages": {
+    "Declarative: Checkout SCM": {
+     "start": 1797718948.185,
+     "dur": 0.235,
+     "status": "SUCCESS"
+    },
+    "Build": {
+     "start": 1797718948.442,
+     "dur": 0.529,
+     "status": "SUCCESS"
+    },
+    "Scan": {
+     "start": 1797718948.977,
+     "dur": 18.247,
+     "status": "SUCCESS"
+    },
+    "Gate": {
+     "start": 1797718967.231,
+     "dur": 0.308,
+     "status": "SUCCESS"
+    },
+    "Load and deploy": {
+     "start": 1797718967.543,
+     "dur": 38.843,
+     "status": "SUCCESS"
+    },
+    "Arm monitor": {
+     "start": 1797719006.395,
+     "dur": 0.061,
+     "status": "SUCCESS"
+    },
+    "Declarative: Post Actions": {
+     "start": 1797719006.467,
+     "dur": 0.603,
+     "status": "SUCCESS"
+    }
+   },
+   "monitor_build": 14,
+   "t_monitor": 1797719013.119914,
+   "t_onset": 1797719033.6551752,
+   "event": {
+    "id": "dd49b2f237",
+    "family": "synflood-low",
+    "evidence": {
+     "cookies_per_s": [
+      678.3498564754441,
+      4016.6734507710794
+     ]
+    },
+    "node": "node-a",
+    "podip": "10.42.1.236",
+    "t_confirm": 1797719034.8611152,
+    "mode": "jenkins",
+    "t_trigger": 1797719034.861121,
+    "queue": "http://127.0.0.1:8080/queue/item/247/",
+    "t_done": 1797719044.3076084,
+    "build": 54,
+    "build_start": 1797719043.049,
+    "build_duration": 0.981,
+    "result": "SUCCESS"
+   },
+   "acked": 568,
+   "lost": 0,
+   "response": {
+    "action": "isolate",
+    "ok": true,
+    "family": "synflood-low",
+    "tier": "moderate",
+    "t_action_start": 1797719043.5579803,
+    "t_action_end": 1797719043.7226307,
+    "event": "dd49b2f237",
+    "mode": "jenkins",
+    "jenkins_build": "54"
+   }
+  },
+  {
+   "k": 5,
+   "family": "miner",
+   "variant": "v1-noble-patched",
+   "t_submit": 1797719100.272906,
+   "ci_build": 57,
+   "ci_result": "SUCCESS",
+   "ci_start": 1797719108.053,
+   "ci_end": 1797719163.758,
+   "stages": {
+    "Declarative: Checkout SCM": {
+     "start": 1797719108.21,
+     "dur": 0.158,
+     "status": "SUCCESS"
+    },
+    "Build": {
+     "start": 1797719108.394,
+     "dur": 0.548,
+     "status": "SUCCESS"
+    },
+    "Scan": {
+     "start": 1797719108.947,
+     "dur": 15.038,
+     "status": "SUCCESS"
+    },
+    "Gate": {
+     "start": 1797719123.99,
+     "dur": 0.297,
+     "status": "SUCCESS"
+    },
+    "Load and deploy": {
+     "start": 1797719124.293,
+     "dur": 38.836,
+     "status": "SUCCESS"
+    },
+    "Arm monitor": {
+     "start": 1797719163.135,
+     "dur": 0.027,
+     "status": "SUCCESS"
+    },
+    "Declarative: Post Actions": {
+     "start": 1797719163.168,
+     "dur": 0.55,
+     "status": "SUCCESS"
+    }
+   },
+   "monitor_build": 15,
+   "t_monitor": 1797719173.275211,
+   "t_onset": 1797719193.6937037,
+   "event": {
+    "id": "9d81fff77e",
+    "family": "miner",
+    "evidence": {
+     "cpu": [
+      0.4492798546641097,
+      0.4990963607398371,
+      0.49916656887963673
+     ],
+     "nproc": [
+      3,
+      3,
+      3
+     ]
+    },
+    "node": "node-a",
+    "podip": "10.42.1.238",
+    "t_confirm": 1797719196.6984766,
+    "mode": "jenkins",
+    "t_trigger": 1797719196.6984808,
+    "queue": "http://127.0.0.1:8080/queue/item/253/",
+    "t_done": 1797719207.1952524,
+    "build": 55,
+    "build_start": 1797719203.061,
+    "build_duration": 4.073,
+    "result": "SUCCESS"
+   },
+   "acked": 562,
+   "lost": 0,
+   "response": {
+    "action": "migrate",
+    "ok": true,
+    "target": "node-c",
+    "handover": {
+     "t_confirm": 1797719203.669705,
+     "t_cordon": 1797719203.9344468,
+     "t_drain": 1797719204.0733929,
+     "n_drain": 234,
+     "t_patch": 1797719204.2121365,
+     "t_running": 1797719206.106107,
+     "bytes": 40523,
+     "t_export": 1797719206.1316702,
+     "t_import": 1797719206.134628,
+     "t_ready": 1797719207.0074027,
+     "t_verified": 1797719207.0120053
+    },
+    "family": "miner",
+    "tier": "severe",
+    "t_action_start": 1797719203.6696327,
+    "t_action_end": 1797719207.0130322,
+    "event": "9d81fff77e",
+    "mode": "jenkins",
+    "jenkins_build": "55"
+   }
+  },
+  {
+   "k": 6,
+   "family": "httpflood",
+   "variant": "v1-noble-patched",
+   "t_submit": 1797719252.342557,
+   "ci_build": 58,
+   "ci_result": "SUCCESS",
+   "ci_start": 1797719258.064,
+   "ci_end": 1797719317.418,
+   "stages": {
+    "Declarative: Checkout SCM": {
+     "start": 1797719258.3,
+     "dur": 0.188,
+     "status": "SUCCESS"
+    },
+    "Build": {
+     "start": 1797719258.523,
+     "dur": 0.84,
+     "status": "SUCCESS"
+    },
+    "Scan": {
+     "start": 1797719259.37,
+     "dur": 18.249,
+     "status": "SUCCESS"
+    },
+    "Gate": {
+     "start": 1797719277.626,
+     "dur": 0.307,
+     "status": "SUCCESS"
+    },
+    "Load and deploy": {
+     "start": 1797719277.939,
+     "dur": 38.839,
+     "status": "SUCCESS"
+    },
+    "Arm monitor": {
+     "start": 1797719316.782,
+     "dur": 0.029,
+     "status": "SUCCESS"
+    },
+    "Declarative: Post Actions": {
+     "start": 1797719316.817,
+     "dur": 0.553,
+     "status": "SUCCESS"
+    }
+   },
+   "monitor_build": 16,
+   "t_monitor": 1797719323.2719078,
+   "t_onset": 1797719343.7098613,
+   "event": {
+    "id": "81dd4ee8b7",
+    "family": "httpflood",
+    "evidence": {
+     "cpu": [
+      0.4874756310685138,
+      0.5091274813804237,
+      0.49905134763843506
+     ],
+     "estab": [
+      82,
+      88,
+      64
+     ]
+    },
+    "node": "node-a",
+    "podip": "10.42.1.240",
+    "t_confirm": 1797719346.76489,
+    "mode": "jenkins",
+    "t_trigger": 1797719346.764895,
+    "queue": "http://127.0.0.1:8080/queue/item/259/",
+    "t_done": 1797719354.16737,
+    "build": 56,
+    "build_start": 1797719353.07,
+    "build_duration": 1.002,
+    "result": "SUCCESS"
+   },
+   "acked": 588,
+   "lost": 0,
+   "response": {
+    "action": "contain",
+    "ok": true,
+    "src": "172.17.0.50",
+    "flows": 60,
+    "total": 60,
+    "sockets_closed": 60,
+    "family": "httpflood",
+    "tier": "minor",
+    "t_action_start": 1797719353.5714457,
+    "t_action_end": 1797719353.7553928,
+    "event": "81dd4ee8b7",
+    "mode": "jenkins",
+    "jenkins_build": "56"
+   }
+  },
+  {
+   "k": 7,
+   "family": "portscan",
+   "variant": "v1-noble-patched",
+   "t_submit": 1797719402.314454,
+   "ci_build": 59,
+   "ci_result": "SUCCESS",
+   "ci_start": 1797719408.074,
+   "ci_end": 1797719464.171,
+   "stages": {
+    "Declarative: Checkout SCM": {
+     "start": 1797719408.266,
+     "dur": 0.192,
+     "status": "SUCCESS"
+    },
+    "Build": {
+     "start": 1797719408.488,
+     "dur": 0.842,
+     "status": "SUCCESS"
+    },
+    "Scan": {
+     "start": 1797719409.337,
+     "dur": 15.041,
+     "status": "SUCCESS"
+    },
+    "Gate": {
+     "start": 1797719424.382,
+     "dur": 0.294,
+     "status": "SUCCESS"
+    },
+    "Load and deploy": {
+     "start": 1797719424.685,
+     "dur": 38.834,
+     "status": "SUCCESS"
+    },
+    "Arm monitor": {
+     "start": 1797719463.526,
+     "dur": 0.047,
+     "status": "SUCCESS"
+    },
+    "Declarative: Post Actions": {
+     "start": 1797719463.579,
+     "dur": 0.552,
+     "status": "SUCCESS"
+    }
+   },
+   "monitor_build": 17,
+   "t_monitor": 1797719473.2220657,
+   "t_onset": 1797719493.671109,
+   "event": {
+    "id": "5908bb9702",
+    "family": "portscan",
+    "evidence": {
+     "rst_per_s": [
+      55382.55099209808,
+      64263.92282945964
+     ]
+    },
+    "node": "node-a",
+    "podip": "10.42.1.242",
+    "t_confirm": 1797719495.7967215,
+    "mode": "jenkins",
+    "t_trigger": 1797719495.7967257,
+    "queue": "http://127.0.0.1:8080/queue/item/265/",
+    "t_done": 1797719504.2475476,
+    "build": 57,
+    "build_start": 1797719503.08,
+    "build_duration": 1.066,
+    "result": "SUCCESS"
+   },
+   "acked": 579,
+   "lost": 0,
+   "response": {
+    "action": "isolate",
+    "ok": true,
+    "family": "portscan",
+    "tier": "moderate",
+    "t_action_start": 1797719503.6682322,
+    "t_action_end": 1797719503.8228354,
+    "event": "5908bb9702",
+    "mode": "jenkins",
+    "jenkins_build": "57"
+   }
+  }
+ ]
+}

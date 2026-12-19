@@ -1,0 +1,20 @@
+slowconn 0 {'node': 'node-a', 'cpu': 0.0, 'ck': 0.0, 'rst': 0.0, 'est': 301, 'nproc': 2}
+httpflood 0 {'node': 'node-a', 'cpu': 0.4897832218234554, 'ck': 0.0, 'rst': 0.0, 'est': 69, 'nproc': 2}
+synflood-low 0 {'node': 'node-a', 'cpu': 0.035981190595984223, 'ck': 1006.4738591710047, 'rst': 0.0, 'est': 0, 'nproc': 2}
+miner 0 {'node': 'node-a', 'cpu': 0.49972382549583927, 'ck': 0.0, 'rst': 0.0, 'est': 0, 'nproc': 3}
+portscan 0 {'node': 'node-a', 'cpu': 0.03198772443741386, 'ck': 0.0, 'rst': 56998.72625175123, 'est': 0, 'nproc': 2}
+synflood-high 0 {'node': 'node-a', 'cpu': 0.03798571608748076, 'ck': 4001.895152226903, 'rst': 0.0, 'est': 0, 'nproc': 2}
+synflood-high 1 {'node': 'node-a', 'cpu': 0.03598319190273855, 'ck': 4007.9278581000353, 'rst': 0.0, 'est': 0, 'nproc': 2}
+portscan 1 {'node': 'node-a', 'cpu': 0.03598402027221697, 'ck': 0.0, 'rst': 61032.89660615477, 'est': 0, 'nproc': 2}
+miner 1 {'node': 'node-a', 'cpu': 0.499776320431539, 'ck': 0.0, 'rst': 0.0, 'est': 0, 'nproc': 3}
+httpflood 1 {'node': 'node-a', 'cpu': 0.4997967116379608, 'ck': 0.0, 'rst': 0.0, 'est': 68, 'nproc': 2}
+slowconn 1 {'node': 'node-a', 'cpu': 0.001998591652516392, 'ck': 0.0, 'rst': 0.0, 'est': 301, 'nproc': 2}
+synflood-low 1 {'node': 'node-a', 'cpu': 0.03598636495323423, 'ck': 1008.8177641890409, 'rst': 0.0, 'est': 0, 'nproc': 2}
+miner 2 {'node': 'node-a', 'cpu': 0.4997750341261792, 'ck': 0.0, 'rst': 0.0, 'est': 1, 'nproc': 3}
+httpflood 2 {'node': 'node-a', 'cpu': 0.501797835830931, 'ck': 0.0, 'rst': 0.0, 'est': 66, 'nproc': 2}
+synflood-high 2 {'node': 'node-a', 'cpu': 0.043978266203358825, 'ck': 4010.0182729062844, 'rst': 0.0, 'est': 0, 'nproc': 2}
+slowconn 2 {'node': 'node-a', 'cpu': 0.0, 'ck': 0.0, 'rst': 0.0, 'est': 301, 'nproc': 2}
+synflood-low 2 {'node': 'node-a', 'cpu': 0.035977313804734935, 'ck': 1007.1649125669582, 'rst': 0.0, 'est': 0, 'nproc': 2}
+portscan 2 {'node': 'node-a', 'cpu': 0.03198519514611732, 'ck': 0.0, 'rst': 63308.0968452417, 'est': 0, 'nproc': 2}
+BASELINE DONE
+PHASE3DONE

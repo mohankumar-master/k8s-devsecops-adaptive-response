@@ -1,0 +1,5 @@
+repeating [('miner', 'jenkins', 0), ('synflood-high', 'jenkins', 0), ('miner', 'jenkins', 1)]
+miner jenkins 0 miner 3.64 10.49 0
+synflood-high jenkins 0 synflood-high 1.69 9.16 0
+miner jenkins 1 miner 3.63 10.46 0
+RERUN DONE

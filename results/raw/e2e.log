@@ -1,0 +1,10 @@
+0 synflood-high SUCCESS synflood-low isolate 0
+1 miner SUCCESS miner migrate 0
+2 httpflood SUCCESS httpflood contain 0
+3 portscan SUCCESS portscan isolate 0
+4 synflood-high SUCCESS synflood-low isolate 0
+5 miner SUCCESS miner migrate 0
+6 httpflood SUCCESS httpflood contain 0
+7 portscan SUCCESS portscan isolate 0
+E2E DONE
+PHASE2DONE
