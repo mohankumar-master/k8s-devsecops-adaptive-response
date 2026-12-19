@@ -8,7 +8,16 @@ def load(tag):
     for n in NODES:
         r = subprocess.run(['docker', 'exec', '-i', n, 'k3s', 'ctr', '-n', 'k8s.io', 'images', 'import', '-'], input=save, capture_output=True)
         if r.returncode: sys.exit(f'load failed on {n}: {r.stderr[-300:]}')
+    warm(tag)
     return time.time() - t0, len(save)
+def warm(tag):
+    """keep the approved image referenced on every worker, so that kubelet image garbage collection cannot remove the migration target's copy"""
+    ds = dict(apiVersion='apps/v1', kind='DaemonSet', metadata=dict(name='shop-image-warm'), spec=dict(selector=dict(matchLabels=dict(app='shop-warm')),
+              template=dict(metadata=dict(labels=dict(app='shop-warm')), spec=dict(tolerations=[dict(operator='Exists')],
+              affinity=dict(nodeAffinity=dict(requiredDuringSchedulingIgnoredDuringExecution=dict(nodeSelectorTerms=[dict(matchExpressions=[dict(key='kubernetes.io/hostname', operator='In', values=list(NODES))])]))),
+              terminationGracePeriodSeconds=0, containers=[dict(name='warm', image=f'docker.io/{tag}', imagePullPolicy='Never', command=['sleep', 'infinity'],
+              resources=dict(requests=dict(cpu='1m', memory='8Mi'), limits=dict(cpu='10m', memory='32Mi')))]))))
+    kc('apply', '-f', '-', inp=json.dumps(ds)); kc('rollout', 'status', 'daemonset/shop-image-warm', '--timeout=90s')
 def manifest(tag, node='node-a', restore='0'):
     pod = dict(nodeSelector={'kubernetes.io/hostname': node}, securityContext=dict(sysctls=[dict(name='net.ipv4.tcp_syncookies', value='1')]), terminationGracePeriodSeconds=2,
                containers=[dict(name='shop', image=f'docker.io/{tag}', imagePullPolicy='Never',

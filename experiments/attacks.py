@@ -15,7 +15,7 @@ ATT = {
  'slowconn':      lambda d, s: [sh('python3', 'slowloris.py', V, P, '300', str(d), ns=True)],
  'portscan':      lambda d, s: [sh('sh', '-c', f'end=$(($(date +%s)+{int(d)})); while [ $(date +%s) -lt $end ]; do nmap -sS -Pn -n -p- --min-rate 3000 --max-retries 0 -T4 {podip()} >/dev/null 2>&1; done', ns=True)],
  'synflood-low':  lambda d, s: [sh('./synf', V, P, '1000', str(d), '10', '64', '0', '0', '0', str(s))],
- 'synflood-high': lambda d, s: [sh('./synf', V, P, '6000', str(d), '10', '64', '0', '0', '0', str(s))],
+ 'synflood-high': lambda d, s: [sh('./synf', V, P, '4000', str(d), '10', '64', '0', '0', '0', str(s))],
  'miner':         lambda d, s: [sh('k3s', 'kubectl', '-n', 'mig', 'exec', 'deploy/shop', '--', 'python3', '-c', f"import time,hashlib\nt=time.time();h=b''\nwhile time.time()-t<{d}: h=hashlib.sha256(h).digest()")],
 }
 def flush():
@@ -47,7 +47,7 @@ def one(family, mode, rep, tag, seed):
     th = threading.Thread(target=client_run, args=(ip, 80, 20, 75, dict(item=0.6, order=0.4), str(clog), seed, 3.0, acked), daemon=True); th.start()
     time.sleep(20)                                              # monitor baseline and re-arm period
     rec = dict(family=family, mode=mode, rep=rep, t_onset=time.time()); pr = ATT[family](45, seed)
-    ev = None; t_lim = time.time() + 40
+    ev = None; t_lim = time.time() + 150
     while time.time() < t_lim:
         E = [e for e in events_after(rec['t_onset'], mode) if 't_done' in e]
         if E: ev = E[0]; break

@@ -34,7 +34,13 @@ def migrate(victim, history, rnd, log, inplace=False):
     oip = old['status']['podIP']; T['old_pod'] = old['metadata']['name']
     if not inplace: subprocess.run(['k3s', 'kubectl', 'cordon', victim], capture_output=True)
     T['t_cordon'] = time.time()
-    tgt = victim if inplace else choose(victim, history, rnd); T['target'] = tgt; T['victim'] = victim; T['inplace'] = inplace
+    tgt = victim if inplace else None
+    for _ in range(5):                                   # the API server can be slow under load; never patch without a target
+        tgt = tgt or choose(victim, history, rnd)
+        if tgt: break
+        time.sleep(1)
+    if not tgt: raise RuntimeError('no healthy target node')
+    T['target'] = tgt; T['victim'] = victim; T['inplace'] = inplace
     d = json.loads(http(f'http://{oip}:9090/drain', b'')); T['t_drain'] = time.time(); T['n_drain'] = d['n']; T['head_drain'] = d['head']
     patch = {'spec': {'template': {'metadata': {'annotations': {'mtd/ts': str(time.time())}}, 'spec': {'nodeSelector': {'kubernetes.io/hostname': tgt},
              'containers': [{'name': 'shop', 'env': [{'name': 'RESTORE', 'value': '1'}, {'name': 'NODE', 'valueFrom': {'fieldRef': {'fieldPath': 'spec.nodeName'}}}]}]}}}}
