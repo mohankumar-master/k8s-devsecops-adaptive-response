@@ -61,7 +61,7 @@ def analyse(fs,cfg):
                 if '  ' not in l: continue
                 h,p=l.split('  ',1); p=p.lstrip('./'); q=fp(p)
                 if q in fs and fs[q][0]=='f' and p not in conf: chk+=1; own.add(q); (fs[q][2]!=h) and mism.append(q)
-    rec=0
+    rec=0; dpkg_own=set(own)   # package precedence: a file that dpkg owns is judged by its dpkg digest only
     for n,e in fs.items():
         if n.endswith('.dist-info/RECORD') and e[0]=='f':
             site=os.path.dirname(os.path.dirname(n)); dn=os.path.basename(os.path.dirname(n))[:-10]; name,ver=dn.rsplit('-',1); 
@@ -69,7 +69,7 @@ def analyse(fs,cfg):
             for r in csv.reader(io.StringIO(e[5].decode())):
                 if not r: continue
                 q=os.path.normpath(os.path.join(site,r[0])).lstrip('/'); own.add(q)
-                if r[1].startswith('sha256=') and q in fs and fs[q][0]=='f': rec+=1; base64.urlsafe_b64encode(fs[q][3]).decode().rstrip('=')!=r[1][7:] and mism.append(q)
+                if r[1].startswith('sha256=') and q in fs and fs[q][0]=='f' and (os.environ.get('SCANNER_PRECEDENCE','1')=='0' or q not in dpkg_own): rec+=1; base64.urlsafe_b64encode(fs[q][3]).decode().rstrip('=')!=r[1][7:] and mism.append(q)
     orph=[]; suid=[]
     for n,e in fs.items():
         if e[0]=='f' and n not in own and not n.startswith(('var/lib/dpkg/','var/cache/','etc/')) and (e[4] or e[1]&0o111):
