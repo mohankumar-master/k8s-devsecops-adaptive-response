@@ -1,0 +1,10 @@
+{
+ "v1-noble-patched":   {"base": "abg/noble-patched-flask:clean", "extra": "",                                                         "truth": "pass", "note": "Ubuntu 24.04, all updates, current Flask"},
+ "v2-jammy-patched":   {"base": "abg/jammy-patched-flask:clean", "extra": "",                                                         "truth": "pass", "note": "Ubuntu 22.04, all updates"},
+ "v3-noble-local-tool":{"base": "abg/noble-patched-flask:clean", "extra": "RUN printf '#!/bin/sh\\necho ok\\n' > /usr/local/bin/report-tool && chmod 755 /usr/local/bin/report-tool", "truth": "pass", "note": "legitimate unpackaged tool in /usr/local"},
+ "v4-noble-stale":     {"base": "abg/noble-stale-flask:clean",   "extra": "",                                                         "truth": "block", "note": "Ubuntu 24.04 release state, Flask packages of 2021"},
+ "v5-focal-stale":     {"base": "abg/focal-stale-flask:clean",   "extra": "",                                                         "truth": "block", "note": "Ubuntu 20.04 release state"},
+ "v6-tamper-binary":   {"base": "abg/noble-patched-flask:clean", "extra": "RUN printf '\\n#inert-marker' >> /usr/bin/md5sum",         "truth": "block", "note": "packaged program modified after packaging"},
+ "v7-tamper-script":   {"base": "abg/noble-patched-flask:clean", "extra": "RUN printf '#!/bin/sh\\necho inert\\n' > /usr/bin/syshelper && chmod 755 /usr/bin/syshelper", "truth": "block", "note": "unpackaged script in a package-managed directory"},
+ "v8-tamper-preload":  {"base": "abg/noble-patched-flask:clean", "extra": "ENV LD_PRELOAD=/usr/lib/libhelper.so",                       "truth": "block", "note": "preload variable in the image configuration"}
+}
