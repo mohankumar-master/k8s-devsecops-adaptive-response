@@ -1,7 +1,7 @@
 """Severity-tiered actions: MINOR -> contain in place (drop the dominant source on the node and close its sockets in the pod),
 MODERATE -> isolate the pod with a NetworkPolicy that admits only known clients on the service ports, SEVERE -> migrate the pod to a
 safe worker with a verified handover of its hash-chained log (the new pod starts from the clean image, so in-container processes are left behind)."""
-import json, subprocess, time, collections, random, threading, sys, pathlib
+import json, subprocess, time, collections, random, threading, sys, pathlib, os
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import migrate as mig
 NS = 'mig'; NODES = ('node-a', 'node-b', 'node-c')
@@ -44,7 +44,9 @@ def isolate(**_):
     return dict(action='isolate', ok=r.returncode == 0)
 def migrate(node, podip, **_):
     T = mig.migrate(node, [node], random.Random(), open('/dev/null', 'w'))
-    threading.Timer(30, mig.uncordon, args=(node,)).start()
+    # return the victim node to the pool after 30 s without keeping this process (or the Jenkins build) alive
+    subprocess.Popen(['sh', '-c', f'sleep 30; k3s kubectl uncordon {node}'], start_new_session=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                     env=dict(os.environ, JENKINS_NODE_COOKIE='dontKillMe', BUILD_ID='dontKillMe'))
     return dict(action='migrate', ok=T['ok'], target=T['target'], handover={k: T[k] for k in T if k.startswith('t_') or k in ('n_drain', 'bytes', 'lost')})
 def respond(family, node, podip):
     tier = TIER.get(family, 'moderate'); t0 = time.time()
