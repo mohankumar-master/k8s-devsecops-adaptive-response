@@ -17,5 +17,5 @@ REF.update({
  'stride': 'S. Dhandapani, “Enhancing software supply chain security through STRIDE-based threat modelling of CI/CD pipelines,” 2025, arXiv:2506.06478.',
  'jenkins': 'Jenkins Project. Pipeline Syntax. Accessed: Dec. 20, 2026. [Online]. Available: https://www.jenkins.io/doc/book/pipeline/syntax/',
  'jenkinsapi': 'Jenkins Project. Remote Access API. Accessed: Dec. 20, 2026. [Online]. Available: https://www.jenkins.io/doc/book/using/remote-access-api/',
- 'beei': 'T. G. Mohan Kumar, H. A. Sanjay, and K. A. Shastry, “DevSecOps-based vulnerability detection framework for Docker images with runtime anomaly detection and adaptive policy enforcement,” Bull. Electr. Eng. Informat., accepted for publication.',
+ 'feio': 'C. Feio, N. Santos, N. Escravana, and B. Pacheco, “An empirical study of DevSecOps focused on continuous security testing,” in Proc. IEEE Eur. Symp. Secur. Privacy Workshops (EuroS&PW), Vienna, Austria, 2024.',
 })
