@@ -8,7 +8,7 @@ Jenkins as the control plane of container defense on Kubernetes. One Jenkins ins
 | `monitor` | `jenkins/monitor.Jenkinsfile` | Sample the pod's network and PID namespaces once per second, classify six attack families, dispatch the response |
 | `respond` | `jenkins/respond.Jenkinsfile` | Severity-tiered response: **contain** (minor), **isolate** (moderate), **migrate** (severe) |
 
-These are the code and data for the manuscript *"Jenkins as the Control Plane of Container Defense: From Tamper-Aware Image Gating to Severity-Tiered Containment, Isolation and Migration in Kubernetes"* (Mohan Kumar T G, Sanjay H A).
+These are the code and data for the manuscript *"Experimental Evaluation of Jenkins-Orchestrated Docker Image Gating and Severity-Tiered Attack Response With Container Migration on a Multi-Node Kubernetes Cluster"* (Mohan Kumar T G, Sanjay H A).
 
 ## Repository layout
 
